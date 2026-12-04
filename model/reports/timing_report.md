@@ -1,6 +1,6 @@
 # NCAA football moneyline timing report
 
-Generated: 2026-12-03T12:07:39Z
+Generated: 2026-12-04T12:50:31Z
 
 Each bucket represents a separate hypothetical entry strategy. Duplicate same-game snapshots inside a bucket are reduced to the latest snapshot. Price CLV is the primary timing metric; ROI and hit rate are secondary.
 
@@ -15,8 +15,8 @@ Status: **provisional** — Highest mean price CLV among sufficiently sampled bu
 | D4 | 96–120 hours | 756 | 74 | 73 | 0.1707 | -23.8% | 1.1% | 0.3% |
 | D3 | 72–96 hours | 719 | 69 | 67 | 0.1728 | -30.1% | 0.1% | -0.0% |
 | D2 | 48–72 hours | 761 | 74 | 72 | 0.1720 | -38.2% | -0.5% | -0.3% |
-| D1 | 24–48 hours | 736 | 79 | 79 | 0.1719 | -32.4% | 0.1% | 0.0% |
-| D0 | 0–24 hours | 753 | 75 | 75 | 0.1698 | -23.2% | 0.0% | 0.0% |
+| D1 | 24–48 hours | 741 | 81 | 79 | 0.1719 | -32.4% | 0.1% | 0.0% |
+| D0 | 0–24 hours | 758 | 75 | 75 | 0.1698 | -23.2% | 0.0% | 0.0% |
 
 ## Persistent-signal price drift
 
@@ -30,7 +30,7 @@ This matched comparison uses only games where the same side remained qualified i
 | D5 | D4 | 53 | 0.2% | 43.4% | -0.1% |
 | D4 | D3 | 57 | 0.8% | 45.6% | -0.6% |
 | D3 | D2 | 57 | -0.6% | 33.3% | 0.5% |
-| D2 | D1 | 63 | -0.4% | 28.6% | 0.0% |
+| D2 | D1 | 65 | -0.1% | 30.8% | -0.1% |
 | D1 | D0 | 66 | -0.5% | 34.8% | 0.5% |
 
 Interpretation rules:
