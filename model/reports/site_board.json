@@ -1,17 +1,72 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T12:07:47.531909Z",
-  "slate_date": "2026-09-03",
-  "run_label": "Dec 6 \u00b7 7:07 AM ET",
+  "generated_at": "2026-12-06T19:27:10Z",
+  "slate_date": "2026-12-12",
+  "run_label": "Dec 6 \u00b7 2:27 PM ET",
   "kickoff_window": null,
   "model_version": "ncaaf-market-residual-v2-alpha75",
-  "week": 1,
-  "scanned_games": 77,
-  "schedule_matches": 77,
+  "week": 15,
+  "scanned_games": 1,
+  "schedule_matches": 1,
   "qualifying_count": 0,
-  "alpha_label": "75% residual \u00b7 21% effective FPI",
+  "alpha_label": "75% residual \u00b7 29% effective FPI",
   "qualified_bets": [],
-  "watchlist": [],
+  "watchlist": [
+    {
+      "rank": 1,
+      "event_id": "actionnetwork-290431",
+      "game": "Navy Midshipmen at Army Black Knights",
+      "selection": "Army Black Knights",
+      "opponent": "Navy Midshipmen",
+      "side": "home",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "sportsbook": "betmgm",
+      "american_odds": -110,
+      "model_probability": 0.515932,
+      "market_probability": 0.50433,
+      "probability_edge": 0.011602,
+      "expected_value": -0.015039,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D6",
+      "book_count": 5,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge +1.2%; needs +1.5%",
+        "Model EV -1.5%; needs +4.0%"
+      ]
+    },
+    {
+      "rank": 2,
+      "event_id": "actionnetwork-290431",
+      "game": "Navy Midshipmen at Army Black Knights",
+      "selection": "Navy Midshipmen",
+      "opponent": "Army Black Knights",
+      "side": "away",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "sportsbook": "betrivers",
+      "american_odds": -104,
+      "model_probability": 0.484068,
+      "market_probability": 0.49567,
+      "probability_edge": -0.011602,
+      "expected_value": -0.050482,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D6",
+      "book_count": 5,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge -1.2%; needs +1.5%",
+        "Model EV -5.0%; needs +4.0%"
+      ]
+    }
+  ],
   "timing_status": "Highest mean price CLV among sufficiently sampled buckets; ROI is a secondary tiebreaker.",
   "timing_buckets": [
     {
@@ -98,7 +153,62 @@
       "candidate": "market_fpi_residual",
       "qualifying_count": 0,
       "qualified_bets": [],
-      "watchlist": [],
+      "watchlist": [
+        {
+          "rank": 1,
+          "event_id": "actionnetwork-290431",
+          "game": "Navy Midshipmen at Army Black Knights",
+          "selection": "Army Black Knights",
+          "opponent": "Navy Midshipmen",
+          "side": "home",
+          "kickoff": "2026-12-12T20:00:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": -110,
+          "model_probability": 0.515932,
+          "market_probability": 0.50433,
+          "probability_edge": 0.011602,
+          "expected_value": -0.015039,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D6",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge +1.2%; needs +1.5%",
+            "Model EV -1.5%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 2,
+          "event_id": "actionnetwork-290431",
+          "game": "Navy Midshipmen at Army Black Knights",
+          "selection": "Navy Midshipmen",
+          "opponent": "Army Black Knights",
+          "side": "away",
+          "kickoff": "2026-12-12T20:00:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": -104,
+          "model_probability": 0.484068,
+          "market_probability": 0.49567,
+          "probability_edge": -0.011602,
+          "expected_value": -0.050482,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D6",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -1.2%; needs +1.5%",
+            "Model EV -5.0%; needs +4.0%"
+          ]
+        }
+      ],
       "price_history": []
     },
     "challenger": {
@@ -110,11 +220,354 @@
       "candidate": "market_public_ensemble",
       "qualifying_count": 0,
       "qualified_bets": [],
-      "watchlist": [],
+      "watchlist": [
+        {
+          "rank": 1,
+          "event_id": "actionnetwork-310196",
+          "game": "Delaware Fightin Blue Hens at Miami (OH) RedHawks",
+          "selection": "Miami (OH) RedHawks",
+          "opponent": "Delaware Fightin Blue Hens",
+          "side": "home",
+          "kickoff": "2026-12-22T18:30:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": -137,
+          "model_probability": 0.605455,
+          "market_probability": 0.552982,
+          "probability_edge": 0.052473,
+          "expected_value": 0.047393,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 1,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "too_few_books"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Only 1 book; needs 3"
+          ]
+        },
+        {
+          "rank": 2,
+          "event_id": "actionnetwork-310322",
+          "game": "Indiana Hoosiers at BYU Cougars",
+          "selection": "Indiana Hoosiers",
+          "opponent": "BYU Cougars",
+          "side": "away",
+          "kickoff": "2026-12-19T01:00:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": -130,
+          "model_probability": 0.583724,
+          "market_probability": 0.548313,
+          "probability_edge": 0.035411,
+          "expected_value": 0.032742,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Model EV +3.3%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 3,
+          "event_id": "actionnetwork-310324",
+          "game": "Iowa Hawkeyes at Tennessee Volunteers",
+          "selection": "Iowa Hawkeyes",
+          "opponent": "Tennessee Volunteers",
+          "side": "away",
+          "kickoff": "2026-12-19T17:00:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": 210,
+          "model_probability": 0.331959,
+          "market_probability": 0.319444,
+          "probability_edge": 0.012514,
+          "expected_value": 0.029073,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge +1.3%; needs +1.5%",
+            "Model EV +2.9%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 4,
+          "event_id": "actionnetwork-310323",
+          "game": "Texas Tech Red Raiders at Miami (FL) Hurricanes",
+          "selection": "Texas Tech Red Raiders",
+          "opponent": "Miami (FL) Hurricanes",
+          "side": "away",
+          "kickoff": "2026-12-20T00:30:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": 205,
+          "model_probability": 0.328794,
+          "market_probability": 0.320755,
+          "probability_edge": 0.00804,
+          "expected_value": 0.002823,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge +0.8%; needs +1.5%",
+            "Model EV +0.3%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 5,
+          "event_id": "actionnetwork-310325",
+          "game": "Boise State Broncos at Texas Longhorns",
+          "selection": "Texas Longhorns",
+          "opponent": "Boise State Broncos",
+          "side": "home",
+          "kickoff": "2026-12-19T20:30:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": -1400,
+          "model_probability": 0.913953,
+          "market_probability": 0.907407,
+          "probability_edge": 0.006545,
+          "expected_value": -0.020765,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge +0.7%; needs +1.5%",
+            "Model EV -2.1%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 6,
+          "event_id": "actionnetwork-290431",
+          "game": "Navy Midshipmen at Army Black Knights",
+          "selection": "Navy Midshipmen",
+          "opponent": "Army Black Knights",
+          "side": "away",
+          "kickoff": "2026-12-12T20:00:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": -104,
+          "model_probability": 0.497187,
+          "market_probability": 0.49567,
+          "probability_edge": 0.001517,
+          "expected_value": -0.024748,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D6",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge +0.2%; needs +1.5%",
+            "Model EV -2.5%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 7,
+          "event_id": "actionnetwork-290431",
+          "game": "Navy Midshipmen at Army Black Knights",
+          "selection": "Army Black Knights",
+          "opponent": "Navy Midshipmen",
+          "side": "home",
+          "kickoff": "2026-12-12T20:00:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": -110,
+          "model_probability": 0.502813,
+          "market_probability": 0.50433,
+          "probability_edge": -0.001517,
+          "expected_value": -0.040084,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D6",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -0.2%; needs +1.5%",
+            "Model EV -4.0%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 8,
+          "event_id": "actionnetwork-310325",
+          "game": "Boise State Broncos at Texas Longhorns",
+          "selection": "Boise State Broncos",
+          "opponent": "Texas Longhorns",
+          "side": "away",
+          "kickoff": "2026-12-19T20:30:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": 1060,
+          "model_probability": 0.086047,
+          "market_probability": 0.092593,
+          "probability_edge": -0.006545,
+          "expected_value": -0.001853,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge -0.7%; needs +1.5%",
+            "Model EV -0.2%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 9,
+          "event_id": "actionnetwork-310323",
+          "game": "Texas Tech Red Raiders at Miami (FL) Hurricanes",
+          "selection": "Miami (FL) Hurricanes",
+          "opponent": "Texas Tech Red Raiders",
+          "side": "home",
+          "kickoff": "2026-12-20T00:30:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": -220,
+          "model_probability": 0.671206,
+          "market_probability": 0.679245,
+          "probability_edge": -0.00804,
+          "expected_value": -0.023701,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge -0.8%; needs +1.5%",
+            "Model EV -2.4%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 10,
+          "event_id": "actionnetwork-310324",
+          "game": "Iowa Hawkeyes at Tennessee Volunteers",
+          "selection": "Tennessee Volunteers",
+          "opponent": "Iowa Hawkeyes",
+          "side": "home",
+          "kickoff": "2026-12-19T17:00:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": -235,
+          "model_probability": 0.668041,
+          "market_probability": 0.680556,
+          "probability_edge": -0.012514,
+          "expected_value": -0.047686,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge -1.3%; needs +1.5%",
+            "Model EV -4.8%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 11,
+          "event_id": "actionnetwork-310322",
+          "game": "Indiana Hoosiers at BYU Cougars",
+          "selection": "BYU Cougars",
+          "opponent": "Indiana Hoosiers",
+          "side": "home",
+          "kickoff": "2026-12-19T01:00:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": 126,
+          "model_probability": 0.416276,
+          "market_probability": 0.451687,
+          "probability_edge": -0.035411,
+          "expected_value": -0.059216,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Probability edge -3.5%; needs +1.5%",
+            "Model EV -5.9%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 12,
+          "event_id": "actionnetwork-310196",
+          "game": "Delaware Fightin Blue Hens at Miami (OH) RedHawks",
+          "selection": "Delaware Fightin Blue Hens",
+          "opponent": "Miami (OH) RedHawks",
+          "side": "away",
+          "kickoff": "2026-12-22T18:30:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": 114,
+          "model_probability": 0.394545,
+          "market_probability": 0.447018,
+          "probability_edge": -0.052473,
+          "expected_value": -0.155674,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 1,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "too_few_books",
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Only 1 book; needs 3",
+            "Probability edge -5.2%; needs +1.5%",
+            "Model EV -15.6%; needs +4.0%"
+          ]
+        }
+      ],
       "price_history": []
     }
   },
-  "market_status": "unavailable",
-  "market_status_message": "Live market refresh unavailable. No selections are displayed; the next scheduled run will retry.",
+  "market_status": "live",
+  "market_status_message": "Live market refresh completed.",
   "research_disclaimer": "Forward paper research only; prices can move after capture."
 }

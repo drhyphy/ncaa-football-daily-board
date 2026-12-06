@@ -1,6 +1,6 @@
 # NCAA football moneyline timing report
 
-Generated: 2026-12-05T12:06:09Z
+Generated: 2026-12-06T19:27:14Z
 
 Each bucket represents a separate hypothetical entry strategy. Duplicate same-game snapshots inside a bucket are reduced to the latest snapshot. Price CLV is the primary timing metric; ROI and hit rate are secondary.
 
@@ -10,7 +10,7 @@ Status: **provisional** — Highest mean price CLV among sufficiently sampled bu
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | D8+ | 192+ hours | 92 | 1 | 1 | 0.2037 | -100.0% | 0.0% | 0.0% |
 | D7 | 168–192 hours | 43 | 0 | 0 | 0.1340 | — | — | — |
-| D6 | 144–168 hours | 420 | 12 | 11 | 0.1697 | 11.3% | 7.9% | 0.7% |
+| D6 | 144–168 hours | 421 | 12 | 11 | 0.1697 | 11.3% | 7.9% | 0.7% |
 | D5 | 120–144 hours | 704 | 68 | 66 | 0.1717 | -27.3% | 2.7% | 0.7% |
 | D4 | 96–120 hours | 756 | 74 | 73 | 0.1710 | -23.8% | 1.1% | 0.3% |
 | D3 | 72–96 hours | 719 | 69 | 67 | 0.1731 | -30.1% | 0.1% | -0.0% |
