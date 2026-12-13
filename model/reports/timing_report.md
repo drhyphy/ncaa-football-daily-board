@@ -1,6 +1,6 @@
 # NCAA football moneyline timing report
 
-Generated: 2026-12-12T05:07:07Z
+Generated: 2026-12-13T12:06:11Z
 
 Each bucket represents a separate hypothetical entry strategy. Duplicate same-game snapshots inside a bucket are reduced to the latest snapshot. Price CLV is the primary timing metric; ROI and hit rate are secondary.
 
@@ -8,15 +8,15 @@ Status: **provisional** — Highest mean price CLV among sufficiently sampled bu
 
 | Horizon | Window | Games captured | Signals | Graded signals | Brier | ROI | Price CLV | Prob. CLV |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| D8+ | 192+ hours | 130 | 5 | 1 | 0.2037 | -100.0% | 0.0% | 0.0% |
+| D8+ | 192+ hours | 130 | 5 | 1 | 0.2041 | -100.0% | 0.0% | 0.0% |
 | D7 | 168–192 hours | 50 | 0 | 0 | 0.1340 | — | — | — |
-| D6 | 144–168 hours | 425 | 13 | 12 | 0.1696 | 2.0% | 7.1% | 0.6% |
-| D5 | 120–144 hours | 706 | 68 | 68 | 0.1723 | -29.5% | 3.1% | 0.8% |
-| D4 | 96–120 hours | 758 | 74 | 74 | 0.1710 | -24.8% | 1.2% | 0.3% |
-| D3 | 72–96 hours | 721 | 69 | 69 | 0.1728 | -32.1% | 0.1% | -0.0% |
-| D2 | 48–72 hours | 762 | 75 | 74 | 0.1721 | -39.9% | -0.3% | -0.2% |
-| D1 | 24–48 hours | 742 | 82 | 81 | 0.1720 | -34.0% | 0.1% | 0.0% |
-| D0 | 0–24 hours | 764 | 78 | 77 | 0.1699 | -25.2% | 0.0% | 0.0% |
+| D6 | 144–168 hours | 428 | 13 | 12 | 0.1698 | 2.0% | 7.1% | 0.6% |
+| D5 | 120–144 hours | 709 | 68 | 68 | 0.1724 | -29.5% | 3.1% | 0.8% |
+| D4 | 96–120 hours | 758 | 74 | 74 | 0.1711 | -24.8% | 1.2% | 0.3% |
+| D3 | 72–96 hours | 721 | 69 | 69 | 0.1730 | -32.1% | 0.1% | -0.0% |
+| D2 | 48–72 hours | 763 | 75 | 75 | 0.1722 | -37.7% | -0.3% | -0.2% |
+| D1 | 24–48 hours | 742 | 82 | 82 | 0.1721 | -32.1% | 0.1% | 0.0% |
+| D0 | 0–24 hours | 764 | 78 | 78 | 0.1701 | -23.2% | 0.0% | 0.0% |
 
 ## Persistent-signal price drift
 
