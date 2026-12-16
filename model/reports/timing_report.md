@@ -1,6 +1,6 @@
 # NCAA football moneyline timing report
 
-Generated: 2026-12-15T08:50:19Z
+Generated: 2026-12-16T05:08:10Z
 
 Each bucket represents a separate hypothetical entry strategy. Duplicate same-game snapshots inside a bucket are reduced to the latest snapshot. Price CLV is the primary timing metric; ROI and hit rate are secondary.
 
@@ -8,15 +8,15 @@ Status: **provisional** — Highest mean price CLV among sufficiently sampled bu
 
 | Horizon | Window | Games captured | Signals | Graded signals | Brier | ROI | Price CLV | Prob. CLV |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| D8+ | 192+ hours | 130 | 5 | 1 | 0.2041 | -100.0% | 0.0% | 0.0% |
-| D7 | 168–192 hours | 54 | 1 | 0 | 0.1340 | — | — | — |
-| D6 | 144–168 hours | 430 | 14 | 12 | 0.1698 | 2.0% | 7.1% | 0.6% |
-| D5 | 120–144 hours | 712 | 68 | 68 | 0.1724 | -29.5% | 3.1% | 0.8% |
-| D4 | 96–120 hours | 764 | 74 | 74 | 0.1711 | -24.8% | 1.2% | 0.3% |
-| D3 | 72–96 hours | 724 | 69 | 69 | 0.1730 | -32.1% | 0.1% | -0.0% |
-| D2 | 48–72 hours | 763 | 75 | 75 | 0.1722 | -37.7% | -0.3% | -0.2% |
-| D1 | 24–48 hours | 743 | 82 | 82 | 0.1721 | -32.1% | 0.1% | 0.0% |
-| D0 | 0–24 hours | 765 | 78 | 78 | 0.1701 | -23.2% | 0.0% | 0.0% |
+| D8+ | 192+ hours | 130 | 6 | 1 | 0.2028 | -100.0% | 0.0% | 0.0% |
+| D7 | 168–192 hours | 58 | 2 | 0 | 0.1330 | — | — | — |
+| D6 | 144–168 hours | 432 | 14 | 12 | 0.1696 | 2.0% | 7.1% | 0.6% |
+| D5 | 120–144 hours | 714 | 69 | 68 | 0.1723 | -29.5% | 3.1% | 0.8% |
+| D4 | 96–120 hours | 764 | 74 | 74 | 0.1710 | -24.8% | 1.2% | 0.3% |
+| D3 | 72–96 hours | 727 | 69 | 69 | 0.1729 | -32.1% | 0.1% | -0.0% |
+| D2 | 48–72 hours | 766 | 75 | 75 | 0.1721 | -37.7% | -0.3% | -0.2% |
+| D1 | 24–48 hours | 743 | 82 | 82 | 0.1720 | -32.1% | 0.1% | 0.0% |
+| D0 | 0–24 hours | 765 | 78 | 78 | 0.1700 | -23.2% | 0.0% | 0.0% |
 
 ## Persistent-signal price drift
 
@@ -24,9 +24,9 @@ This matched comparison uses only games where the same side remained qualified i
 
 | Earlier | Later | Persistent signals | Earlier price advantage | Earlier price better | Later EV change |
 |---|---:|---:|---:|---:|---:|
-| D8+ | D7 | 1 | 0.0% | 0.0% | -0.1% |
+| D8+ | D7 | 2 | -0.7% | 0.0% | -0.5% |
 | D7 | D6 | 1 | -6.4% | 0.0% | 5.1% |
-| D6 | D5 | 5 | -0.2% | 40.0% | -3.1% |
+| D6 | D5 | 6 | -0.2% | 33.3% | -2.6% |
 | D5 | D4 | 53 | 0.2% | 43.4% | -0.1% |
 | D4 | D3 | 57 | 0.8% | 45.6% | -0.6% |
 | D3 | D2 | 57 | -0.6% | 33.3% | 0.5% |
