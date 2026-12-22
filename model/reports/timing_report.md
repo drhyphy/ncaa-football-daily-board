@@ -1,6 +1,6 @@
 # NCAA football moneyline timing report
 
-Generated: 2026-12-21T12:05:59Z
+Generated: 2026-12-22T12:11:00Z
 
 Each bucket represents a separate hypothetical entry strategy. Duplicate same-game snapshots inside a bucket are reduced to the latest snapshot. Price CLV is the primary timing metric; ROI and hit rate are secondary.
 
@@ -8,15 +8,15 @@ Status: **provisional** — Highest mean price CLV among sufficiently sampled bu
 
 | Horizon | Window | Games captured | Signals | Graded signals | Brier | ROI | Price CLV | Prob. CLV |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| D8+ | 192+ hours | 134 | 6 | 1 | 0.2038 | -100.0% | 0.0% | 0.0% |
-| D7 | 168–192 hours | 67 | 3 | 0 | 0.1361 | — | — | — |
-| D6 | 144–168 hours | 443 | 16 | 13 | 0.1694 | -5.9% | 7.5% | 0.9% |
-| D5 | 120–144 hours | 727 | 72 | 68 | 0.1722 | -29.5% | 3.1% | 0.8% |
-| D4 | 96–120 hours | 774 | 78 | 74 | 0.1709 | -24.8% | 1.2% | 0.3% |
-| D3 | 72–96 hours | 737 | 75 | 69 | 0.1728 | -32.1% | 0.1% | -0.0% |
-| D2 | 48–72 hours | 777 | 80 | 75 | 0.1721 | -37.7% | -0.3% | -0.2% |
-| D1 | 24–48 hours | 753 | 86 | 82 | 0.1720 | -32.1% | 0.1% | 0.0% |
-| D0 | 0–24 hours | 773 | 80 | 78 | 0.1700 | -23.2% | 0.0% | 0.0% |
+| D8+ | 192+ hours | 134 | 6 | 2 | 0.2018 | -100.0% | -6.9% | -1.6% |
+| D7 | 168–192 hours | 70 | 3 | 1 | 0.1347 | -100.0% | -13.7% | -3.1% |
+| D6 | 144–168 hours | 445 | 16 | 14 | 0.1691 | -12.6% | 6.4% | 0.6% |
+| D5 | 120–144 hours | 727 | 72 | 69 | 0.1719 | -30.5% | 3.0% | 0.7% |
+| D4 | 96–120 hours | 779 | 78 | 75 | 0.1707 | -25.8% | 1.1% | 0.2% |
+| D3 | 72–96 hours | 737 | 75 | 71 | 0.1726 | -34.0% | -0.0% | -0.1% |
+| D2 | 48–72 hours | 779 | 80 | 77 | 0.1718 | -39.3% | -0.3% | -0.2% |
+| D1 | 24–48 hours | 757 | 89 | 84 | 0.1717 | -33.7% | 0.1% | -0.0% |
+| D0 | 0–24 hours | 775 | 82 | 80 | 0.1698 | -25.2% | 0.0% | 0.0% |
 
 ## Persistent-signal price drift
 
@@ -30,8 +30,8 @@ This matched comparison uses only games where the same side remained qualified i
 | D5 | D4 | 56 | 0.1% | 41.1% | -0.1% |
 | D4 | D3 | 61 | 0.7% | 44.3% | -0.5% |
 | D3 | D2 | 62 | -0.7% | 30.6% | 0.6% |
-| D2 | D1 | 69 | -0.1% | 31.9% | -0.1% |
-| D1 | D0 | 71 | -0.4% | 36.6% | 0.3% |
+| D2 | D1 | 71 | -0.2% | 31.0% | -0.0% |
+| D1 | D0 | 73 | -0.4% | 35.6% | 0.3% |
 
 Interpretation rules:
 
