@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T18:38:37Z",
-  "slate_date": "2026-12-30",
-  "run_label": "Dec 30 \u00b7 1:38 PM ET",
+  "generated_at": "2026-12-31T17:54:44Z",
+  "slate_date": "2026-12-31",
+  "run_label": "Dec 31 \u00b7 12:54 PM ET",
   "kickoff_window": null,
   "model_version": "ncaaf-market-residual-v2-alpha75",
   "week": 1,
-  "scanned_games": 13,
-  "schedule_matches": 13,
+  "scanned_games": 10,
+  "schedule_matches": 10,
   "qualifying_count": 3,
   "alpha_label": "75% residual \u00b7 21% effective FPI",
   "qualified_bets": [
@@ -21,12 +21,12 @@
       "kickoff": "2027-01-02T20:30:00.000Z",
       "sportsbook": "fanduel",
       "american_odds": 340,
-      "model_probability": 0.27276,
-      "market_probability": 0.234098,
-      "probability_edge": 0.038663,
-      "expected_value": 0.200146,
+      "model_probability": 0.26785,
+      "market_probability": 0.228495,
+      "probability_edge": 0.039355,
+      "expected_value": 0.178539,
       "stake_fraction": 0.005,
-      "timing_bucket": "D3",
+      "timing_bucket": "D2",
       "book_count": 5,
       "qualifies": true,
       "flags": [],
@@ -34,27 +34,6 @@
     },
     {
       "rank": 2,
-      "event_id": "actionnetwork-310356",
-      "game": "SMU Mustangs at UCLA Bruins",
-      "selection": "SMU Mustangs",
-      "opponent": "UCLA Bruins",
-      "side": "away",
-      "kickoff": "2026-12-31T19:00:00.000Z",
-      "sportsbook": "fanduel",
-      "american_odds": 265,
-      "model_probability": 0.311595,
-      "market_probability": 0.282029,
-      "probability_edge": 0.029566,
-      "expected_value": 0.137322,
-      "stake_fraction": 0.005,
-      "timing_bucket": "D1",
-      "book_count": 5,
-      "qualifies": true,
-      "flags": [],
-      "gate_reasons": []
-    },
-    {
-      "rank": 3,
       "event_id": "actionnetwork-310357",
       "game": "USC Trojans at Ole Miss Rebels",
       "selection": "USC Trojans",
@@ -62,13 +41,34 @@
       "side": "away",
       "kickoff": "2026-12-31T20:45:00.000Z",
       "sportsbook": "betrivers",
-      "american_odds": 163,
-      "model_probability": 0.410533,
-      "market_probability": 0.390764,
-      "probability_edge": 0.019769,
-      "expected_value": 0.079701,
-      "stake_fraction": 0.00489,
-      "timing_bucket": "D1",
+      "american_odds": 235,
+      "model_probability": 0.336061,
+      "market_probability": 0.299838,
+      "probability_edge": 0.036223,
+      "expected_value": 0.125804,
+      "stake_fraction": 0.005,
+      "timing_bucket": "D0",
+      "book_count": 5,
+      "qualifies": true,
+      "flags": [],
+      "gate_reasons": []
+    },
+    {
+      "rank": 3,
+      "event_id": "actionnetwork-310356",
+      "game": "SMU Mustangs at UCLA Bruins",
+      "selection": "SMU Mustangs",
+      "opponent": "UCLA Bruins",
+      "side": "away",
+      "kickoff": "2026-12-31T19:00:00.000Z",
+      "sportsbook": "fanduel",
+      "american_odds": 300,
+      "model_probability": 0.278288,
+      "market_probability": 0.242812,
+      "probability_edge": 0.035476,
+      "expected_value": 0.11315,
+      "stake_fraction": 0.003772,
+      "timing_bucket": "D0",
       "book_count": 5,
       "qualifies": true,
       "flags": [],
@@ -85,49 +85,24 @@
       "side": "home",
       "kickoff": "2027-01-03T00:30:00.000Z",
       "sportsbook": "fanduel",
-      "american_odds": -250,
-      "model_probability": 0.724859,
-      "market_probability": 0.688898,
-      "probability_edge": 0.035961,
-      "expected_value": 0.014803,
+      "american_odds": -265,
+      "model_probability": 0.733906,
+      "market_probability": 0.701195,
+      "probability_edge": 0.032711,
+      "expected_value": 0.010852,
       "stake_fraction": 0.0,
-      "timing_bucket": "D3",
+      "timing_bucket": "D2",
       "book_count": 5,
       "qualifies": false,
       "flags": [
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Model EV +1.5%; needs +4.0%"
+        "Model EV +1.1%; needs +4.0%"
       ]
     },
     {
       "rank": 2,
-      "event_id": "actionnetwork-310338",
-      "game": "Penn State Nittany Lions at Kentucky Wildcats",
-      "selection": "Penn State Nittany Lions",
-      "opponent": "Kentucky Wildcats",
-      "side": "away",
-      "kickoff": "2026-12-30T20:00:00.000Z",
-      "sportsbook": "draftkings",
-      "american_odds": 124,
-      "model_probability": 0.45272,
-      "market_probability": 0.431488,
-      "probability_edge": 0.021232,
-      "expected_value": 0.014093,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 5,
-      "qualifies": false,
-      "flags": [
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Model EV +1.4%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 3,
       "event_id": "actionnetwork-310619",
       "game": "BYU Cougars at Georgia Bulldogs",
       "selection": "BYU Cougars",
@@ -135,13 +110,13 @@
       "side": "away",
       "kickoff": "2027-01-01T21:00:00.000Z",
       "sportsbook": "betrivers",
-      "american_odds": 800,
+      "american_odds": 700,
       "model_probability": 0.138565,
       "market_probability": 0.129032,
       "probability_edge": 0.009533,
-      "expected_value": 0.247089,
+      "expected_value": 0.108524,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D1",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -152,19 +127,19 @@
       ]
     },
     {
-      "rank": 4,
-      "event_id": "actionnetwork-310358",
-      "game": "Baylor Bears at Missouri Tigers",
-      "selection": "Baylor Bears",
-      "opponent": "Missouri Tigers",
+      "rank": 3,
+      "event_id": "actionnetwork-310329",
+      "game": "Oklahoma Sooners at Wisconsin Badgers",
+      "selection": "Oklahoma Sooners",
+      "opponent": "Wisconsin Badgers",
       "side": "away",
-      "kickoff": "2027-01-01T00:30:00.000Z",
-      "sportsbook": "betrivers",
-      "american_odds": 130,
-      "model_probability": 0.436319,
-      "market_probability": 0.42685,
-      "probability_edge": 0.009469,
-      "expected_value": 0.003533,
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "sportsbook": "betmgm",
+      "american_odds": -130,
+      "model_probability": 0.562062,
+      "market_probability": 0.552982,
+      "probability_edge": 0.00908,
+      "expected_value": -0.005583,
       "stake_fraction": 0.0,
       "timing_bucket": "D1",
       "book_count": 5,
@@ -175,25 +150,25 @@
       ],
       "gate_reasons": [
         "Probability edge +0.9%; needs +1.5%",
-        "Model EV +0.4%; needs +4.0%"
+        "Model EV -0.6%; needs +4.0%"
       ]
     },
     {
-      "rank": 5,
-      "event_id": "actionnetwork-310329",
-      "game": "Oklahoma Sooners at Wisconsin Badgers",
-      "selection": "Oklahoma Sooners",
-      "opponent": "Wisconsin Badgers",
+      "rank": 4,
+      "event_id": "actionnetwork-310358",
+      "game": "Baylor Bears at Missouri Tigers",
+      "selection": "Baylor Bears",
+      "opponent": "Missouri Tigers",
       "side": "away",
-      "kickoff": "2027-01-02T17:00:00.000Z",
-      "sportsbook": "fanduel",
-      "american_odds": -140,
-      "model_probability": 0.568882,
-      "market_probability": 0.561651,
-      "probability_edge": 0.007231,
-      "expected_value": -0.024773,
+      "kickoff": "2027-01-01T00:30:00.000Z",
+      "sportsbook": "betmgm",
+      "american_odds": 120,
+      "model_probability": 0.444553,
+      "market_probability": 0.437228,
+      "probability_edge": 0.007325,
+      "expected_value": -0.021983,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D0",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -202,11 +177,11 @@
       ],
       "gate_reasons": [
         "Probability edge +0.7%; needs +1.5%",
-        "Model EV -2.5%; needs +4.0%"
+        "Model EV -2.2%; needs +4.0%"
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "event_id": "actionnetwork-310652",
       "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
       "selection": "Iowa Hawkeyes",
@@ -214,38 +189,11 @@
       "side": "away",
       "kickoff": "2027-01-01T17:00:00.000Z",
       "sportsbook": "fanduel",
-      "american_odds": 330,
+      "american_odds": 320,
       "model_probability": 0.235596,
       "market_probability": 0.229358,
       "probability_edge": 0.006238,
-      "expected_value": 0.013063,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D1",
-      "book_count": 5,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge +0.6%; needs +1.5%",
-        "Model EV +1.3%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 7,
-      "event_id": "actionnetwork-310339",
-      "game": "Florida Gators at Nebraska Cornhuskers",
-      "selection": "Nebraska Cornhuskers",
-      "opponent": "Florida Gators",
-      "side": "home",
-      "kickoff": "2026-12-31T17:00:00.000Z",
-      "sportsbook": "draftkings",
-      "american_odds": 114,
-      "model_probability": 0.45474,
-      "market_probability": 0.448559,
-      "probability_edge": 0.006181,
-      "expected_value": -0.026857,
+      "expected_value": -0.010497,
       "stake_fraction": 0.0,
       "timing_bucket": "D0",
       "book_count": 5,
@@ -256,25 +204,25 @@
       ],
       "gate_reasons": [
         "Probability edge +0.6%; needs +1.5%",
-        "Model EV -2.7%; needs +4.0%"
+        "Model EV -1.0%; needs +4.0%"
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "event_id": "actionnetwork-310360",
       "game": "Ohio Bobcats at North Dakota State Bison",
       "selection": "Ohio Bobcats",
       "opponent": "North Dakota State Bison",
       "side": "away",
       "kickoff": "2027-01-02T21:30:00.000Z",
-      "sportsbook": "betrivers",
+      "sportsbook": "betmgm",
       "american_odds": 310,
       "model_probability": 0.239605,
       "market_probability": 0.235849,
       "probability_edge": 0.003756,
       "expected_value": -0.017618,
       "stake_fraction": 0.0,
-      "timing_bucket": "D3",
+      "timing_bucket": "D2",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -287,21 +235,21 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "event_id": "actionnetwork-310657",
       "game": "Texas Longhorns at Wake Forest Demon Deacons",
       "selection": "Wake Forest Demon Deacons",
       "opponent": "Texas Longhorns",
       "side": "home",
       "kickoff": "2027-01-02T01:00:00.000Z",
-      "sportsbook": "betrivers",
-      "american_odds": 150,
-      "model_probability": 0.396879,
-      "market_probability": 0.395257,
-      "probability_edge": 0.001622,
-      "expected_value": -0.007803,
+      "sportsbook": "betmgm",
+      "american_odds": 145,
+      "model_probability": 0.393323,
+      "market_probability": 0.390764,
+      "probability_edge": 0.002559,
+      "expected_value": -0.03636,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D1",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -309,66 +257,12 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge +0.2%; needs +1.5%",
-        "Model EV -0.8%; needs +4.0%"
+        "Probability edge +0.3%; needs +1.5%",
+        "Model EV -3.6%; needs +4.0%"
       ]
     },
     {
-      "rank": 10,
-      "event_id": "actionnetwork-310686",
-      "game": "Miami (FL) Hurricanes at Utah Utes",
-      "selection": "Utah Utes",
-      "opponent": "Miami (FL) Hurricanes",
-      "side": "home",
-      "kickoff": "2026-12-31T00:30:00.000Z",
-      "sportsbook": "caesars",
-      "american_odds": -107,
-      "model_probability": 0.498959,
-      "market_probability": 0.497805,
-      "probability_edge": 0.001154,
-      "expected_value": -0.034724,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 5,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge +0.1%; needs +1.5%",
-        "Model EV -3.5%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 11,
-      "event_id": "actionnetwork-310686",
-      "game": "Miami (FL) Hurricanes at Utah Utes",
-      "selection": "Miami (FL) Hurricanes",
-      "opponent": "Utah Utes",
-      "side": "away",
-      "kickoff": "2026-12-31T00:30:00.000Z",
-      "sportsbook": "draftkings",
-      "american_odds": -108,
-      "model_probability": 0.501041,
-      "market_probability": 0.502195,
-      "probability_edge": -0.001154,
-      "expected_value": -0.035032,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 5,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge -0.1%; needs +1.5%",
-        "Model EV -3.5%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "event_id": "actionnetwork-310657",
       "game": "Texas Longhorns at Wake Forest Demon Deacons",
       "selection": "Texas Longhorns",
@@ -376,13 +270,13 @@
       "side": "away",
       "kickoff": "2027-01-02T01:00:00.000Z",
       "sportsbook": "fanduel",
-      "american_odds": -162,
-      "model_probability": 0.603121,
-      "market_probability": 0.604743,
-      "probability_edge": -0.001622,
-      "expected_value": -0.024582,
+      "american_odds": -170,
+      "model_probability": 0.606677,
+      "market_probability": 0.609236,
+      "probability_edge": -0.002559,
+      "expected_value": -0.036453,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D1",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -390,26 +284,26 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -0.2%; needs +1.5%",
-        "Model EV -2.5%; needs +4.0%"
+        "Probability edge -0.3%; needs +1.5%",
+        "Model EV -3.6%; needs +4.0%"
       ]
     },
     {
-      "rank": 13,
+      "rank": 9,
       "event_id": "actionnetwork-310360",
       "game": "Ohio Bobcats at North Dakota State Bison",
       "selection": "North Dakota State Bison",
       "opponent": "Ohio Bobcats",
       "side": "home",
       "kickoff": "2027-01-02T21:30:00.000Z",
-      "sportsbook": "fanduel",
+      "sportsbook": "betmgm",
       "american_odds": -375,
       "model_probability": 0.760395,
       "market_probability": 0.764151,
       "probability_edge": -0.003756,
       "expected_value": -0.036833,
       "stake_fraction": 0.0,
-      "timing_bucket": "D3",
+      "timing_bucket": "D2",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -422,34 +316,7 @@
       ]
     },
     {
-      "rank": 14,
-      "event_id": "actionnetwork-310339",
-      "game": "Florida Gators at Nebraska Cornhuskers",
-      "selection": "Florida Gators",
-      "opponent": "Nebraska Cornhuskers",
-      "side": "away",
-      "kickoff": "2026-12-31T17:00:00.000Z",
-      "sportsbook": "betmgm",
-      "american_odds": -130,
-      "model_probability": 0.54526,
-      "market_probability": 0.551441,
-      "probability_edge": -0.006181,
-      "expected_value": -0.035308,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 5,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge -0.6%; needs +1.5%",
-        "Model EV -3.5%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 15,
+      "rank": 10,
       "event_id": "actionnetwork-310652",
       "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
       "selection": "Notre Dame Fighting Irish",
@@ -463,7 +330,7 @@
       "probability_edge": -0.006238,
       "expected_value": -0.034437,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -476,21 +343,21 @@
       ]
     },
     {
-      "rank": 16,
-      "event_id": "actionnetwork-310329",
-      "game": "Oklahoma Sooners at Wisconsin Badgers",
-      "selection": "Wisconsin Badgers",
-      "opponent": "Oklahoma Sooners",
+      "rank": 11,
+      "event_id": "actionnetwork-310358",
+      "game": "Baylor Bears at Missouri Tigers",
+      "selection": "Missouri Tigers",
+      "opponent": "Baylor Bears",
       "side": "home",
-      "kickoff": "2027-01-02T17:00:00.000Z",
-      "sportsbook": "betrivers",
-      "american_odds": 128,
-      "model_probability": 0.431118,
-      "market_probability": 0.438349,
-      "probability_edge": -0.007231,
-      "expected_value": -0.017051,
+      "kickoff": "2027-01-01T00:30:00.000Z",
+      "sportsbook": "caesars",
+      "american_odds": -141,
+      "model_probability": 0.555447,
+      "market_probability": 0.562772,
+      "probability_edge": -0.007325,
+      "expected_value": -0.050619,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D0",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -499,23 +366,23 @@
       ],
       "gate_reasons": [
         "Probability edge -0.7%; needs +1.5%",
-        "Model EV -1.7%; needs +4.0%"
+        "Model EV -5.1%; needs +4.0%"
       ]
     },
     {
-      "rank": 17,
-      "event_id": "actionnetwork-310358",
-      "game": "Baylor Bears at Missouri Tigers",
-      "selection": "Missouri Tigers",
-      "opponent": "Baylor Bears",
+      "rank": 12,
+      "event_id": "actionnetwork-310329",
+      "game": "Oklahoma Sooners at Wisconsin Badgers",
+      "selection": "Wisconsin Badgers",
+      "opponent": "Oklahoma Sooners",
       "side": "home",
-      "kickoff": "2027-01-01T00:30:00.000Z",
-      "sportsbook": "draftkings",
-      "american_odds": -142,
-      "model_probability": 0.563681,
-      "market_probability": 0.57315,
-      "probability_edge": -0.009469,
-      "expected_value": -0.03936,
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "sportsbook": "caesars",
+      "american_odds": 119,
+      "model_probability": 0.437938,
+      "market_probability": 0.447018,
+      "probability_edge": -0.00908,
+      "expected_value": -0.040915,
       "stake_fraction": 0.0,
       "timing_bucket": "D1",
       "book_count": 5,
@@ -526,11 +393,11 @@
       ],
       "gate_reasons": [
         "Probability edge -0.9%; needs +1.5%",
-        "Model EV -3.9%; needs +4.0%"
+        "Model EV -4.1%; needs +4.0%"
       ]
     },
     {
-      "rank": 18,
+      "rank": 13,
       "event_id": "actionnetwork-310619",
       "game": "BYU Cougars at Georgia Bulldogs",
       "selection": "Georgia Bulldogs",
@@ -544,7 +411,7 @@
       "probability_edge": -0.009533,
       "expected_value": -0.042851,
       "stake_fraction": 0.0,
-      "timing_bucket": "D2",
+      "timing_bucket": "D1",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -557,21 +424,21 @@
       ]
     },
     {
-      "rank": 19,
-      "event_id": "actionnetwork-310357",
-      "game": "USC Trojans at Ole Miss Rebels",
-      "selection": "Ole Miss Rebels",
-      "opponent": "USC Trojans",
-      "side": "home",
-      "kickoff": "2026-12-31T20:45:00.000Z",
-      "sportsbook": "caesars",
-      "american_odds": -164,
-      "model_probability": 0.589467,
-      "market_probability": 0.609236,
-      "probability_edge": -0.019769,
-      "expected_value": -0.051101,
+      "rank": 14,
+      "event_id": "actionnetwork-310340",
+      "game": "Iowa State Cyclones at LSU Tigers",
+      "selection": "Iowa State Cyclones",
+      "opponent": "LSU Tigers",
+      "side": "away",
+      "kickoff": "2027-01-03T00:30:00.000Z",
+      "sportsbook": "draftkings",
+      "american_odds": 225,
+      "model_probability": 0.266094,
+      "market_probability": 0.298805,
+      "probability_edge": -0.032711,
+      "expected_value": -0.135194,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D2",
       "book_count": 5,
       "qualifies": false,
       "flags": [
@@ -579,24 +446,24 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -2.0%; needs +1.5%",
-        "Model EV -5.1%; needs +4.0%"
+        "Probability edge -3.3%; needs +1.5%",
+        "Model EV -13.5%; needs +4.0%"
       ]
     },
     {
-      "rank": 20,
-      "event_id": "actionnetwork-310338",
-      "game": "Penn State Nittany Lions at Kentucky Wildcats",
-      "selection": "Kentucky Wildcats",
-      "opponent": "Penn State Nittany Lions",
+      "rank": 15,
+      "event_id": "actionnetwork-310356",
+      "game": "SMU Mustangs at UCLA Bruins",
+      "selection": "UCLA Bruins",
+      "opponent": "SMU Mustangs",
       "side": "home",
-      "kickoff": "2026-12-30T20:00:00.000Z",
+      "kickoff": "2026-12-31T19:00:00.000Z",
       "sportsbook": "caesars",
-      "american_odds": -143,
-      "model_probability": 0.54728,
-      "market_probability": 0.568512,
-      "probability_edge": -0.021232,
-      "expected_value": -0.070007,
+      "american_odds": -360,
+      "model_probability": 0.721712,
+      "market_probability": 0.757188,
+      "probability_edge": -0.035476,
+      "expected_value": -0.077812,
       "stake_fraction": 0.0,
       "timing_bucket": "D0",
       "book_count": 5,
@@ -606,8 +473,62 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -2.1%; needs +1.5%",
-        "Model EV -7.0%; needs +4.0%"
+        "Probability edge -3.5%; needs +1.5%",
+        "Model EV -7.8%; needs +4.0%"
+      ]
+    },
+    {
+      "rank": 16,
+      "event_id": "actionnetwork-310357",
+      "game": "USC Trojans at Ole Miss Rebels",
+      "selection": "Ole Miss Rebels",
+      "opponent": "USC Trojans",
+      "side": "home",
+      "kickoff": "2026-12-31T20:45:00.000Z",
+      "sportsbook": "fanduel",
+      "american_odds": -260,
+      "model_probability": 0.663939,
+      "market_probability": 0.700162,
+      "probability_edge": -0.036223,
+      "expected_value": -0.0807,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D0",
+      "book_count": 5,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge -3.6%; needs +1.5%",
+        "Model EV -8.1%; needs +4.0%"
+      ]
+    },
+    {
+      "rank": 17,
+      "event_id": "actionnetwork-310359",
+      "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+      "selection": "Memphis Tigers",
+      "opponent": "Louisiana Tech Bulldogs",
+      "side": "away",
+      "kickoff": "2027-01-02T20:30:00.000Z",
+      "sportsbook": "betrivers",
+      "american_odds": -385,
+      "model_probability": 0.73215,
+      "market_probability": 0.771505,
+      "probability_edge": -0.039355,
+      "expected_value": -0.077681,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D2",
+      "book_count": 5,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge -3.9%; needs +1.5%",
+        "Model EV -7.8%; needs +4.0%"
       ]
     }
   ],
@@ -617,70 +538,70 @@
       "label": "D8+",
       "window": "192+ hours",
       "signals": 6,
-      "graded": 4,
-      "price_clv": -0.0848267851916886,
-      "roi": -0.23750000000000004
+      "graded": 5,
+      "price_clv": -0.12220925424030737,
+      "roi": -0.39
     },
     {
       "label": "D7",
       "window": "168\u2013192 hours",
       "signals": 5,
-      "graded": 3,
-      "price_clv": -0.10893571358891811,
-      "roi": 0.016666666666666607
+      "graded": 4,
+      "price_clv": -0.1496365678003842,
+      "roi": -0.23750000000000004
     },
     {
       "label": "D6",
       "window": "144\u2013168 hours",
       "signals": 18,
-      "graded": 16,
-      "price_clv": 0.04397379108617819,
-      "roi": -0.04445546737213407
+      "graded": 17,
+      "price_clv": 0.025402442761415796,
+      "roi": -0.1006639692914203
     },
     {
       "label": "D5",
       "window": "120\u2013144 hours",
       "signals": 74,
-      "graded": 72,
-      "price_clv": 0.025991528554968352,
-      "roi": -0.29165844294966153
+      "graded": 73,
+      "price_clv": 0.021615230069700772,
+      "roi": -0.3013617519503511
     },
     {
       "label": "D4",
       "window": "96\u2013120 hours",
       "signals": 82,
-      "graded": 79,
-      "price_clv": 0.008892825867563979,
-      "roi": -0.26794584647458325
+      "graded": 80,
+      "price_clv": 0.0051131872833498635,
+      "roi": -0.277096523393651
     },
     {
       "label": "D3",
       "window": "72\u201396 hours",
       "signals": 79,
-      "graded": 76,
-      "price_clv": -0.0025288326478977653,
-      "roi": -0.3241375997993394
+      "graded": 77,
+      "price_clv": -0.00574274391221078,
+      "roi": -0.3329150335681792
     },
     {
       "label": "D2",
       "window": "48\u201372 hours",
-      "signals": 84,
-      "graded": 82,
-      "price_clv": -0.005164567092521555,
-      "roi": -0.33682656143407735
+      "signals": 85,
+      "graded": 83,
+      "price_clv": -0.007983432968305736,
+      "roi": -0.3448166028625825
     },
     {
       "label": "D1",
       "window": "24\u201348 hours",
       "signals": 95,
-      "graded": 91,
-      "price_clv": -0.0004450465161979335,
-      "roi": -0.30154340985475864
+      "graded": 93,
+      "price_clv": 0.0017726656976680736,
+      "roi": -0.287531723621323
     },
     {
       "label": "D0",
       "window": "0\u201324 hours",
-      "signals": 89,
+      "signals": 91,
       "graded": 89,
       "price_clv": 0.0,
       "roi": -0.23493974689273717
@@ -692,13 +613,6 @@
       "side": "away",
       "selection": "SMU Mustangs",
       "snapshots": [
-        {
-          "captured_at": "2026-12-17T12:11:19Z",
-          "timing_bucket": "D8+",
-          "american_odds": 172,
-          "expected_value": 0.026111,
-          "qualifies": false
-        },
         {
           "captured_at": "2026-12-18T12:10:06Z",
           "timing_bucket": "D8+",
@@ -789,6 +703,13 @@
           "american_odds": 265,
           "expected_value": 0.137322,
           "qualifies": true
+        },
+        {
+          "captured_at": "2026-12-31T17:54:44Z",
+          "timing_bucket": "D0",
+          "american_odds": 300,
+          "expected_value": 0.11315,
+          "qualifies": true
         }
       ]
     },
@@ -797,13 +718,6 @@
       "side": "away",
       "selection": "USC Trojans",
       "snapshots": [
-        {
-          "captured_at": "2026-12-17T12:11:19Z",
-          "timing_bucket": "D8+",
-          "american_odds": -108,
-          "expected_value": -0.017448,
-          "qualifies": false
-        },
         {
           "captured_at": "2026-12-18T12:10:06Z",
           "timing_bucket": "D8+",
@@ -894,6 +808,13 @@
           "american_odds": 163,
           "expected_value": 0.079701,
           "qualifies": true
+        },
+        {
+          "captured_at": "2026-12-31T17:54:44Z",
+          "timing_bucket": "D0",
+          "american_odds": 235,
+          "expected_value": 0.125804,
+          "qualifies": true
         }
       ]
     },
@@ -902,13 +823,6 @@
       "side": "home",
       "selection": "Louisiana Tech Bulldogs",
       "snapshots": [
-        {
-          "captured_at": "2026-12-17T12:11:19Z",
-          "timing_bucket": "D8+",
-          "american_odds": 235,
-          "expected_value": 0.073423,
-          "qualifies": true
-        },
         {
           "captured_at": "2026-12-18T12:10:06Z",
           "timing_bucket": "D8+",
@@ -999,6 +913,13 @@
           "american_odds": 340,
           "expected_value": 0.200146,
           "qualifies": true
+        },
+        {
+          "captured_at": "2026-12-31T17:54:44Z",
+          "timing_bucket": "D2",
+          "american_odds": 340,
+          "expected_value": 0.178539,
+          "qualifies": true
         }
       ]
     }
@@ -1023,12 +944,12 @@
           "kickoff": "2027-01-02T20:30:00.000Z",
           "sportsbook": "fanduel",
           "american_odds": 340,
-          "model_probability": 0.27276,
-          "market_probability": 0.234098,
-          "probability_edge": 0.038663,
-          "expected_value": 0.200146,
+          "model_probability": 0.26785,
+          "market_probability": 0.228495,
+          "probability_edge": 0.039355,
+          "expected_value": 0.178539,
           "stake_fraction": 0.005,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": true,
           "flags": [],
@@ -1036,27 +957,6 @@
         },
         {
           "rank": 2,
-          "event_id": "actionnetwork-310356",
-          "game": "SMU Mustangs at UCLA Bruins",
-          "selection": "SMU Mustangs",
-          "opponent": "UCLA Bruins",
-          "side": "away",
-          "kickoff": "2026-12-31T19:00:00.000Z",
-          "sportsbook": "fanduel",
-          "american_odds": 265,
-          "model_probability": 0.311595,
-          "market_probability": 0.282029,
-          "probability_edge": 0.029566,
-          "expected_value": 0.137322,
-          "stake_fraction": 0.005,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": true,
-          "flags": [],
-          "gate_reasons": []
-        },
-        {
-          "rank": 3,
           "event_id": "actionnetwork-310357",
           "game": "USC Trojans at Ole Miss Rebels",
           "selection": "USC Trojans",
@@ -1064,13 +964,34 @@
           "side": "away",
           "kickoff": "2026-12-31T20:45:00.000Z",
           "sportsbook": "betrivers",
-          "american_odds": 163,
-          "model_probability": 0.410533,
-          "market_probability": 0.390764,
-          "probability_edge": 0.019769,
-          "expected_value": 0.079701,
-          "stake_fraction": 0.00489,
-          "timing_bucket": "D1",
+          "american_odds": 235,
+          "model_probability": 0.336061,
+          "market_probability": 0.299838,
+          "probability_edge": 0.036223,
+          "expected_value": 0.125804,
+          "stake_fraction": 0.005,
+          "timing_bucket": "D0",
+          "book_count": 5,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 3,
+          "event_id": "actionnetwork-310356",
+          "game": "SMU Mustangs at UCLA Bruins",
+          "selection": "SMU Mustangs",
+          "opponent": "UCLA Bruins",
+          "side": "away",
+          "kickoff": "2026-12-31T19:00:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": 300,
+          "model_probability": 0.278288,
+          "market_probability": 0.242812,
+          "probability_edge": 0.035476,
+          "expected_value": 0.11315,
+          "stake_fraction": 0.003772,
+          "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": true,
           "flags": [],
@@ -1087,49 +1008,24 @@
           "side": "home",
           "kickoff": "2027-01-03T00:30:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": -250,
-          "model_probability": 0.724859,
-          "market_probability": 0.688898,
-          "probability_edge": 0.035961,
-          "expected_value": 0.014803,
+          "american_odds": -265,
+          "model_probability": 0.733906,
+          "market_probability": 0.701195,
+          "probability_edge": 0.032711,
+          "expected_value": 0.010852,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +1.5%; needs +4.0%"
+            "Model EV +1.1%; needs +4.0%"
           ]
         },
         {
           "rank": 2,
-          "event_id": "actionnetwork-310338",
-          "game": "Penn State Nittany Lions at Kentucky Wildcats",
-          "selection": "Penn State Nittany Lions",
-          "opponent": "Kentucky Wildcats",
-          "side": "away",
-          "kickoff": "2026-12-30T20:00:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": 124,
-          "model_probability": 0.45272,
-          "market_probability": 0.431488,
-          "probability_edge": 0.021232,
-          "expected_value": 0.014093,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Model EV +1.4%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 3,
           "event_id": "actionnetwork-310619",
           "game": "BYU Cougars at Georgia Bulldogs",
           "selection": "BYU Cougars",
@@ -1137,13 +1033,13 @@
           "side": "away",
           "kickoff": "2027-01-01T21:00:00.000Z",
           "sportsbook": "betrivers",
-          "american_odds": 800,
+          "american_odds": 700,
           "model_probability": 0.138565,
           "market_probability": 0.129032,
           "probability_edge": 0.009533,
-          "expected_value": 0.247089,
+          "expected_value": 0.108524,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1154,19 +1050,19 @@
           ]
         },
         {
-          "rank": 4,
-          "event_id": "actionnetwork-310358",
-          "game": "Baylor Bears at Missouri Tigers",
-          "selection": "Baylor Bears",
-          "opponent": "Missouri Tigers",
+          "rank": 3,
+          "event_id": "actionnetwork-310329",
+          "game": "Oklahoma Sooners at Wisconsin Badgers",
+          "selection": "Oklahoma Sooners",
+          "opponent": "Wisconsin Badgers",
           "side": "away",
-          "kickoff": "2027-01-01T00:30:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 130,
-          "model_probability": 0.436319,
-          "market_probability": 0.42685,
-          "probability_edge": 0.009469,
-          "expected_value": 0.003533,
+          "kickoff": "2027-01-02T17:00:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": -130,
+          "model_probability": 0.562062,
+          "market_probability": 0.552982,
+          "probability_edge": 0.00908,
+          "expected_value": -0.005583,
           "stake_fraction": 0.0,
           "timing_bucket": "D1",
           "book_count": 5,
@@ -1177,25 +1073,25 @@
           ],
           "gate_reasons": [
             "Probability edge +0.9%; needs +1.5%",
-            "Model EV +0.4%; needs +4.0%"
+            "Model EV -0.6%; needs +4.0%"
           ]
         },
         {
-          "rank": 5,
-          "event_id": "actionnetwork-310329",
-          "game": "Oklahoma Sooners at Wisconsin Badgers",
-          "selection": "Oklahoma Sooners",
-          "opponent": "Wisconsin Badgers",
+          "rank": 4,
+          "event_id": "actionnetwork-310358",
+          "game": "Baylor Bears at Missouri Tigers",
+          "selection": "Baylor Bears",
+          "opponent": "Missouri Tigers",
           "side": "away",
-          "kickoff": "2027-01-02T17:00:00.000Z",
-          "sportsbook": "fanduel",
-          "american_odds": -140,
-          "model_probability": 0.568882,
-          "market_probability": 0.561651,
-          "probability_edge": 0.007231,
-          "expected_value": -0.024773,
+          "kickoff": "2027-01-01T00:30:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": 120,
+          "model_probability": 0.444553,
+          "market_probability": 0.437228,
+          "probability_edge": 0.007325,
+          "expected_value": -0.021983,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1204,11 +1100,11 @@
           ],
           "gate_reasons": [
             "Probability edge +0.7%; needs +1.5%",
-            "Model EV -2.5%; needs +4.0%"
+            "Model EV -2.2%; needs +4.0%"
           ]
         },
         {
-          "rank": 6,
+          "rank": 5,
           "event_id": "actionnetwork-310652",
           "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
           "selection": "Iowa Hawkeyes",
@@ -1216,38 +1112,11 @@
           "side": "away",
           "kickoff": "2027-01-01T17:00:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": 330,
+          "american_odds": 320,
           "model_probability": 0.235596,
           "market_probability": 0.229358,
           "probability_edge": 0.006238,
-          "expected_value": 0.013063,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.6%; needs +1.5%",
-            "Model EV +1.3%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 7,
-          "event_id": "actionnetwork-310339",
-          "game": "Florida Gators at Nebraska Cornhuskers",
-          "selection": "Nebraska Cornhuskers",
-          "opponent": "Florida Gators",
-          "side": "home",
-          "kickoff": "2026-12-31T17:00:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": 114,
-          "model_probability": 0.45474,
-          "market_probability": 0.448559,
-          "probability_edge": 0.006181,
-          "expected_value": -0.026857,
+          "expected_value": -0.010497,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
@@ -1258,25 +1127,25 @@
           ],
           "gate_reasons": [
             "Probability edge +0.6%; needs +1.5%",
-            "Model EV -2.7%; needs +4.0%"
+            "Model EV -1.0%; needs +4.0%"
           ]
         },
         {
-          "rank": 8,
+          "rank": 6,
           "event_id": "actionnetwork-310360",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "Ohio Bobcats",
           "opponent": "North Dakota State Bison",
           "side": "away",
           "kickoff": "2027-01-02T21:30:00.000Z",
-          "sportsbook": "betrivers",
+          "sportsbook": "betmgm",
           "american_odds": 310,
           "model_probability": 0.239605,
           "market_probability": 0.235849,
           "probability_edge": 0.003756,
           "expected_value": -0.017618,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1289,21 +1158,21 @@
           ]
         },
         {
-          "rank": 9,
+          "rank": 7,
           "event_id": "actionnetwork-310657",
           "game": "Texas Longhorns at Wake Forest Demon Deacons",
           "selection": "Wake Forest Demon Deacons",
           "opponent": "Texas Longhorns",
           "side": "home",
           "kickoff": "2027-01-02T01:00:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 150,
-          "model_probability": 0.396879,
-          "market_probability": 0.395257,
-          "probability_edge": 0.001622,
-          "expected_value": -0.007803,
+          "sportsbook": "betmgm",
+          "american_odds": 145,
+          "model_probability": 0.393323,
+          "market_probability": 0.390764,
+          "probability_edge": 0.002559,
+          "expected_value": -0.03636,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1311,66 +1180,12 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge +0.2%; needs +1.5%",
-            "Model EV -0.8%; needs +4.0%"
+            "Probability edge +0.3%; needs +1.5%",
+            "Model EV -3.6%; needs +4.0%"
           ]
         },
         {
-          "rank": 10,
-          "event_id": "actionnetwork-310686",
-          "game": "Miami (FL) Hurricanes at Utah Utes",
-          "selection": "Utah Utes",
-          "opponent": "Miami (FL) Hurricanes",
-          "side": "home",
-          "kickoff": "2026-12-31T00:30:00.000Z",
-          "sportsbook": "caesars",
-          "american_odds": -107,
-          "model_probability": 0.498959,
-          "market_probability": 0.497805,
-          "probability_edge": 0.001154,
-          "expected_value": -0.034724,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.1%; needs +1.5%",
-            "Model EV -3.5%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 11,
-          "event_id": "actionnetwork-310686",
-          "game": "Miami (FL) Hurricanes at Utah Utes",
-          "selection": "Miami (FL) Hurricanes",
-          "opponent": "Utah Utes",
-          "side": "away",
-          "kickoff": "2026-12-31T00:30:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": -108,
-          "model_probability": 0.501041,
-          "market_probability": 0.502195,
-          "probability_edge": -0.001154,
-          "expected_value": -0.035032,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.1%; needs +1.5%",
-            "Model EV -3.5%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 12,
+          "rank": 8,
           "event_id": "actionnetwork-310657",
           "game": "Texas Longhorns at Wake Forest Demon Deacons",
           "selection": "Texas Longhorns",
@@ -1378,13 +1193,13 @@
           "side": "away",
           "kickoff": "2027-01-02T01:00:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": -162,
-          "model_probability": 0.603121,
-          "market_probability": 0.604743,
-          "probability_edge": -0.001622,
-          "expected_value": -0.024582,
+          "american_odds": -170,
+          "model_probability": 0.606677,
+          "market_probability": 0.609236,
+          "probability_edge": -0.002559,
+          "expected_value": -0.036453,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1392,26 +1207,26 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -0.2%; needs +1.5%",
-            "Model EV -2.5%; needs +4.0%"
+            "Probability edge -0.3%; needs +1.5%",
+            "Model EV -3.6%; needs +4.0%"
           ]
         },
         {
-          "rank": 13,
+          "rank": 9,
           "event_id": "actionnetwork-310360",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "North Dakota State Bison",
           "opponent": "Ohio Bobcats",
           "side": "home",
           "kickoff": "2027-01-02T21:30:00.000Z",
-          "sportsbook": "fanduel",
+          "sportsbook": "betmgm",
           "american_odds": -375,
           "model_probability": 0.760395,
           "market_probability": 0.764151,
           "probability_edge": -0.003756,
           "expected_value": -0.036833,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1424,34 +1239,7 @@
           ]
         },
         {
-          "rank": 14,
-          "event_id": "actionnetwork-310339",
-          "game": "Florida Gators at Nebraska Cornhuskers",
-          "selection": "Florida Gators",
-          "opponent": "Nebraska Cornhuskers",
-          "side": "away",
-          "kickoff": "2026-12-31T17:00:00.000Z",
-          "sportsbook": "betmgm",
-          "american_odds": -130,
-          "model_probability": 0.54526,
-          "market_probability": 0.551441,
-          "probability_edge": -0.006181,
-          "expected_value": -0.035308,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.6%; needs +1.5%",
-            "Model EV -3.5%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 15,
+          "rank": 10,
           "event_id": "actionnetwork-310652",
           "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
           "selection": "Notre Dame Fighting Irish",
@@ -1465,7 +1253,7 @@
           "probability_edge": -0.006238,
           "expected_value": -0.034437,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1478,21 +1266,21 @@
           ]
         },
         {
-          "rank": 16,
-          "event_id": "actionnetwork-310329",
-          "game": "Oklahoma Sooners at Wisconsin Badgers",
-          "selection": "Wisconsin Badgers",
-          "opponent": "Oklahoma Sooners",
+          "rank": 11,
+          "event_id": "actionnetwork-310358",
+          "game": "Baylor Bears at Missouri Tigers",
+          "selection": "Missouri Tigers",
+          "opponent": "Baylor Bears",
           "side": "home",
-          "kickoff": "2027-01-02T17:00:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 128,
-          "model_probability": 0.431118,
-          "market_probability": 0.438349,
-          "probability_edge": -0.007231,
-          "expected_value": -0.017051,
+          "kickoff": "2027-01-01T00:30:00.000Z",
+          "sportsbook": "caesars",
+          "american_odds": -141,
+          "model_probability": 0.555447,
+          "market_probability": 0.562772,
+          "probability_edge": -0.007325,
+          "expected_value": -0.050619,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1501,23 +1289,23 @@
           ],
           "gate_reasons": [
             "Probability edge -0.7%; needs +1.5%",
-            "Model EV -1.7%; needs +4.0%"
+            "Model EV -5.1%; needs +4.0%"
           ]
         },
         {
-          "rank": 17,
-          "event_id": "actionnetwork-310358",
-          "game": "Baylor Bears at Missouri Tigers",
-          "selection": "Missouri Tigers",
-          "opponent": "Baylor Bears",
+          "rank": 12,
+          "event_id": "actionnetwork-310329",
+          "game": "Oklahoma Sooners at Wisconsin Badgers",
+          "selection": "Wisconsin Badgers",
+          "opponent": "Oklahoma Sooners",
           "side": "home",
-          "kickoff": "2027-01-01T00:30:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": -142,
-          "model_probability": 0.563681,
-          "market_probability": 0.57315,
-          "probability_edge": -0.009469,
-          "expected_value": -0.03936,
+          "kickoff": "2027-01-02T17:00:00.000Z",
+          "sportsbook": "caesars",
+          "american_odds": 119,
+          "model_probability": 0.437938,
+          "market_probability": 0.447018,
+          "probability_edge": -0.00908,
+          "expected_value": -0.040915,
           "stake_fraction": 0.0,
           "timing_bucket": "D1",
           "book_count": 5,
@@ -1528,11 +1316,11 @@
           ],
           "gate_reasons": [
             "Probability edge -0.9%; needs +1.5%",
-            "Model EV -3.9%; needs +4.0%"
+            "Model EV -4.1%; needs +4.0%"
           ]
         },
         {
-          "rank": 18,
+          "rank": 13,
           "event_id": "actionnetwork-310619",
           "game": "BYU Cougars at Georgia Bulldogs",
           "selection": "Georgia Bulldogs",
@@ -1546,7 +1334,7 @@
           "probability_edge": -0.009533,
           "expected_value": -0.042851,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1559,21 +1347,21 @@
           ]
         },
         {
-          "rank": 19,
-          "event_id": "actionnetwork-310357",
-          "game": "USC Trojans at Ole Miss Rebels",
-          "selection": "Ole Miss Rebels",
-          "opponent": "USC Trojans",
-          "side": "home",
-          "kickoff": "2026-12-31T20:45:00.000Z",
-          "sportsbook": "caesars",
-          "american_odds": -164,
-          "model_probability": 0.589467,
-          "market_probability": 0.609236,
-          "probability_edge": -0.019769,
-          "expected_value": -0.051101,
+          "rank": 14,
+          "event_id": "actionnetwork-310340",
+          "game": "Iowa State Cyclones at LSU Tigers",
+          "selection": "Iowa State Cyclones",
+          "opponent": "LSU Tigers",
+          "side": "away",
+          "kickoff": "2027-01-03T00:30:00.000Z",
+          "sportsbook": "draftkings",
+          "american_odds": 225,
+          "model_probability": 0.266094,
+          "market_probability": 0.298805,
+          "probability_edge": -0.032711,
+          "expected_value": -0.135194,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -1581,24 +1369,24 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -2.0%; needs +1.5%",
-            "Model EV -5.1%; needs +4.0%"
+            "Probability edge -3.3%; needs +1.5%",
+            "Model EV -13.5%; needs +4.0%"
           ]
         },
         {
-          "rank": 20,
-          "event_id": "actionnetwork-310338",
-          "game": "Penn State Nittany Lions at Kentucky Wildcats",
-          "selection": "Kentucky Wildcats",
-          "opponent": "Penn State Nittany Lions",
+          "rank": 15,
+          "event_id": "actionnetwork-310356",
+          "game": "SMU Mustangs at UCLA Bruins",
+          "selection": "UCLA Bruins",
+          "opponent": "SMU Mustangs",
           "side": "home",
-          "kickoff": "2026-12-30T20:00:00.000Z",
+          "kickoff": "2026-12-31T19:00:00.000Z",
           "sportsbook": "caesars",
-          "american_odds": -143,
-          "model_probability": 0.54728,
-          "market_probability": 0.568512,
-          "probability_edge": -0.021232,
-          "expected_value": -0.070007,
+          "american_odds": -360,
+          "model_probability": 0.721712,
+          "market_probability": 0.757188,
+          "probability_edge": -0.035476,
+          "expected_value": -0.077812,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
@@ -1608,8 +1396,62 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -2.1%; needs +1.5%",
-            "Model EV -7.0%; needs +4.0%"
+            "Probability edge -3.5%; needs +1.5%",
+            "Model EV -7.8%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 16,
+          "event_id": "actionnetwork-310357",
+          "game": "USC Trojans at Ole Miss Rebels",
+          "selection": "Ole Miss Rebels",
+          "opponent": "USC Trojans",
+          "side": "home",
+          "kickoff": "2026-12-31T20:45:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": -260,
+          "model_probability": 0.663939,
+          "market_probability": 0.700162,
+          "probability_edge": -0.036223,
+          "expected_value": -0.0807,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -3.6%; needs +1.5%",
+            "Model EV -8.1%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 17,
+          "event_id": "actionnetwork-310359",
+          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+          "selection": "Memphis Tigers",
+          "opponent": "Louisiana Tech Bulldogs",
+          "side": "away",
+          "kickoff": "2027-01-02T20:30:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": -385,
+          "model_probability": 0.73215,
+          "market_probability": 0.771505,
+          "probability_edge": -0.039355,
+          "expected_value": -0.077681,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D2",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -3.9%; needs +1.5%",
+            "Model EV -7.8%; needs +4.0%"
           ]
         }
       ],
@@ -1619,13 +1461,6 @@
           "side": "away",
           "selection": "SMU Mustangs",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 172,
-              "expected_value": 0.026111,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -1716,6 +1551,13 @@
               "american_odds": 265,
               "expected_value": 0.137322,
               "qualifies": true
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D0",
+              "american_odds": 300,
+              "expected_value": 0.11315,
+              "qualifies": true
             }
           ]
         },
@@ -1724,13 +1566,6 @@
           "side": "away",
           "selection": "USC Trojans",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": -108,
-              "expected_value": -0.017448,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -1821,6 +1656,13 @@
               "american_odds": 163,
               "expected_value": 0.079701,
               "qualifies": true
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D0",
+              "american_odds": 235,
+              "expected_value": 0.125804,
+              "qualifies": true
             }
           ]
         },
@@ -1829,13 +1671,6 @@
           "side": "home",
           "selection": "Louisiana Tech Bulldogs",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 235,
-              "expected_value": 0.073423,
-              "qualifies": true
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -1926,6 +1761,13 @@
               "american_odds": 340,
               "expected_value": 0.200146,
               "qualifies": true
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D2",
+              "american_odds": 340,
+              "expected_value": 0.178539,
+              "qualifies": true
             }
           ]
         }
@@ -1938,7 +1780,7 @@
       "description": "A shadow research model. Its signals are tracked daily but never place paper bets.",
       "research_only": true,
       "candidate": "market_public_ensemble",
-      "qualifying_count": 5,
+      "qualifying_count": 4,
       "qualified_bets": [
         {
           "rank": 1,
@@ -1949,74 +1791,11 @@
           "side": "away",
           "kickoff": "2026-12-31T19:00:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": 265,
-          "model_probability": 0.332665,
-          "market_probability": 0.282029,
-          "probability_edge": 0.050636,
-          "expected_value": 0.214229,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": true,
-          "flags": [],
-          "gate_reasons": []
-        },
-        {
-          "rank": 2,
-          "event_id": "actionnetwork-310359",
-          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
-          "selection": "Louisiana Tech Bulldogs",
-          "opponent": "Memphis Tigers",
-          "side": "home",
-          "kickoff": "2027-01-02T20:30:00.000Z",
-          "sportsbook": "fanduel",
-          "american_odds": 340,
-          "model_probability": 0.259644,
-          "market_probability": 0.234098,
-          "probability_edge": 0.025546,
-          "expected_value": 0.142433,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D3",
-          "book_count": 5,
-          "qualifies": true,
-          "flags": [],
-          "gate_reasons": []
-        },
-        {
-          "rank": 3,
-          "event_id": "actionnetwork-310357",
-          "game": "USC Trojans at Ole Miss Rebels",
-          "selection": "USC Trojans",
-          "opponent": "Ole Miss Rebels",
-          "side": "away",
-          "kickoff": "2026-12-31T20:45:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 163,
-          "model_probability": 0.411218,
-          "market_probability": 0.390764,
-          "probability_edge": 0.020454,
-          "expected_value": 0.081504,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": true,
-          "flags": [],
-          "gate_reasons": []
-        },
-        {
-          "rank": 4,
-          "event_id": "actionnetwork-310338",
-          "game": "Penn State Nittany Lions at Kentucky Wildcats",
-          "selection": "Penn State Nittany Lions",
-          "opponent": "Kentucky Wildcats",
-          "side": "away",
-          "kickoff": "2026-12-30T20:00:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": 124,
-          "model_probability": 0.473148,
-          "market_probability": 0.431488,
-          "probability_edge": 0.04166,
-          "expected_value": 0.059852,
+          "american_odds": 300,
+          "model_probability": 0.298089,
+          "market_probability": 0.242812,
+          "probability_edge": 0.055278,
+          "expected_value": 0.192356,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
@@ -2025,21 +1804,63 @@
           "gate_reasons": []
         },
         {
-          "rank": 5,
+          "rank": 2,
+          "event_id": "actionnetwork-310357",
+          "game": "USC Trojans at Ole Miss Rebels",
+          "selection": "USC Trojans",
+          "opponent": "Ole Miss Rebels",
+          "side": "away",
+          "kickoff": "2026-12-31T20:45:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": 235,
+          "model_probability": 0.336694,
+          "market_probability": 0.299838,
+          "probability_edge": 0.036856,
+          "expected_value": 0.127926,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 5,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 3,
+          "event_id": "actionnetwork-310359",
+          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+          "selection": "Louisiana Tech Bulldogs",
+          "opponent": "Memphis Tigers",
+          "side": "home",
+          "kickoff": "2027-01-02T20:30:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": 340,
+          "model_probability": 0.254887,
+          "market_probability": 0.228495,
+          "probability_edge": 0.026392,
+          "expected_value": 0.121501,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D2",
+          "book_count": 5,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 4,
           "event_id": "actionnetwork-310360",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "Ohio Bobcats",
           "opponent": "North Dakota State Bison",
           "side": "away",
           "kickoff": "2027-01-02T21:30:00.000Z",
-          "sportsbook": "betrivers",
+          "sportsbook": "betmgm",
           "american_odds": 310,
           "model_probability": 0.253776,
           "market_probability": 0.235849,
           "probability_edge": 0.017927,
           "expected_value": 0.040481,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": true,
           "flags": [],
@@ -2056,20 +1877,20 @@
           "side": "home",
           "kickoff": "2027-01-03T00:30:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": -250,
-          "model_probability": 0.738997,
-          "market_probability": 0.688898,
-          "probability_edge": 0.050099,
-          "expected_value": 0.034596,
+          "american_odds": -265,
+          "model_probability": 0.747741,
+          "market_probability": 0.701195,
+          "probability_edge": 0.046546,
+          "expected_value": 0.029908,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +3.5%; needs +4.0%"
+            "Model EV +3.0%; needs +4.0%"
           ]
         },
         {
@@ -2081,20 +1902,20 @@
           "side": "away",
           "kickoff": "2027-01-02T01:00:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": -162,
-          "model_probability": 0.636244,
-          "market_probability": 0.604743,
-          "probability_edge": 0.031501,
-          "expected_value": 0.028988,
+          "american_odds": -170,
+          "model_probability": 0.639681,
+          "market_probability": 0.609236,
+          "probability_edge": 0.030445,
+          "expected_value": 0.015964,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +2.9%; needs +4.0%"
+            "Model EV +1.6%; needs +4.0%"
           ]
         },
         {
@@ -2105,46 +1926,48 @@
           "opponent": "Wisconsin Badgers",
           "side": "away",
           "kickoff": "2027-01-02T17:00:00.000Z",
-          "sportsbook": "fanduel",
-          "american_odds": -140,
-          "model_probability": 0.588991,
-          "market_probability": 0.561651,
-          "probability_edge": 0.02734,
-          "expected_value": 0.009698,
+          "sportsbook": "betmgm",
+          "american_odds": -130,
+          "model_probability": 0.582255,
+          "market_probability": 0.552982,
+          "probability_edge": 0.029273,
+          "expected_value": 0.030143,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +1.0%; needs +4.0%"
+            "Model EV +3.0%; needs +4.0%"
           ]
         },
         {
           "rank": 4,
-          "event_id": "actionnetwork-310686",
-          "game": "Miami (FL) Hurricanes at Utah Utes",
-          "selection": "Miami (FL) Hurricanes",
-          "opponent": "Utah Utes",
-          "side": "away",
-          "kickoff": "2026-12-31T00:30:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": -108,
-          "model_probability": 0.527351,
-          "market_probability": 0.502195,
-          "probability_edge": 0.025156,
-          "expected_value": 0.015639,
+          "event_id": "actionnetwork-310358",
+          "game": "Baylor Bears at Missouri Tigers",
+          "selection": "Missouri Tigers",
+          "opponent": "Baylor Bears",
+          "side": "home",
+          "kickoff": "2027-01-01T00:30:00.000Z",
+          "sportsbook": "caesars",
+          "american_odds": -141,
+          "model_probability": 0.572502,
+          "market_probability": 0.562772,
+          "probability_edge": 0.00973,
+          "expected_value": -0.021468,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": false,
           "flags": [
+            "edge_below_threshold",
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +1.6%; needs +4.0%"
+            "Probability edge +1.0%; needs +1.5%",
+            "Model EV -2.1%; needs +4.0%"
           ]
         },
         {
@@ -2156,13 +1979,13 @@
           "side": "away",
           "kickoff": "2027-01-01T21:00:00.000Z",
           "sportsbook": "betrivers",
-          "american_odds": 800,
+          "american_odds": 700,
           "model_probability": 0.137117,
           "market_probability": 0.129032,
           "probability_edge": 0.008085,
-          "expected_value": 0.234056,
+          "expected_value": 0.096939,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2174,60 +1997,6 @@
         },
         {
           "rank": 6,
-          "event_id": "actionnetwork-310358",
-          "game": "Baylor Bears at Missouri Tigers",
-          "selection": "Missouri Tigers",
-          "opponent": "Baylor Bears",
-          "side": "home",
-          "kickoff": "2027-01-01T00:30:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": -142,
-          "model_probability": 0.580621,
-          "market_probability": 0.57315,
-          "probability_edge": 0.007472,
-          "expected_value": -0.01049,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.7%; needs +1.5%",
-            "Model EV -1.0%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 7,
-          "event_id": "actionnetwork-310339",
-          "game": "Florida Gators at Nebraska Cornhuskers",
-          "selection": "Florida Gators",
-          "opponent": "Nebraska Cornhuskers",
-          "side": "away",
-          "kickoff": "2026-12-31T17:00:00.000Z",
-          "sportsbook": "betmgm",
-          "american_odds": -130,
-          "model_probability": 0.553051,
-          "market_probability": 0.551441,
-          "probability_edge": 0.00161,
-          "expected_value": -0.021524,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.2%; needs +1.5%",
-            "Model EV -2.2%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 8,
           "event_id": "actionnetwork-310652",
           "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
           "selection": "Iowa Hawkeyes",
@@ -2235,13 +2004,13 @@
           "side": "away",
           "kickoff": "2027-01-01T17:00:00.000Z",
           "sportsbook": "fanduel",
-          "american_odds": 330,
-          "model_probability": 0.230096,
+          "american_odds": 320,
+          "model_probability": 0.230106,
           "market_probability": 0.229358,
-          "probability_edge": 0.000739,
-          "expected_value": -0.010585,
+          "probability_edge": 0.000749,
+          "expected_value": -0.033553,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2250,11 +2019,11 @@
           ],
           "gate_reasons": [
             "Probability edge +0.1%; needs +1.5%",
-            "Model EV -1.1%; needs +4.0%"
+            "Model EV -3.4%; needs +4.0%"
           ]
         },
         {
-          "rank": 9,
+          "rank": 7,
           "event_id": "actionnetwork-310652",
           "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
           "selection": "Notre Dame Fighting Irish",
@@ -2263,37 +2032,10 @@
           "kickoff": "2027-01-01T17:00:00.000Z",
           "sportsbook": "caesars",
           "american_odds": -380,
-          "model_probability": 0.769904,
+          "model_probability": 0.769894,
           "market_probability": 0.770642,
-          "probability_edge": -0.000739,
-          "expected_value": -0.02749,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.1%; needs +1.5%",
-            "Model EV -2.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 10,
-          "event_id": "actionnetwork-310339",
-          "game": "Florida Gators at Nebraska Cornhuskers",
-          "selection": "Nebraska Cornhuskers",
-          "opponent": "Florida Gators",
-          "side": "home",
-          "kickoff": "2026-12-31T17:00:00.000Z",
-          "sportsbook": "draftkings",
-          "american_odds": 114,
-          "model_probability": 0.446949,
-          "market_probability": 0.448559,
-          "probability_edge": -0.00161,
-          "expected_value": -0.04353,
+          "probability_edge": -0.000749,
+          "expected_value": -0.027503,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
@@ -2303,39 +2045,12 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -0.2%; needs +1.5%",
-            "Model EV -4.4%; needs +4.0%"
+            "Probability edge -0.1%; needs +1.5%",
+            "Model EV -2.8%; needs +4.0%"
           ]
         },
         {
-          "rank": 11,
-          "event_id": "actionnetwork-310358",
-          "game": "Baylor Bears at Missouri Tigers",
-          "selection": "Baylor Bears",
-          "opponent": "Missouri Tigers",
-          "side": "away",
-          "kickoff": "2027-01-01T00:30:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 130,
-          "model_probability": 0.419379,
-          "market_probability": 0.42685,
-          "probability_edge": -0.007472,
-          "expected_value": -0.035429,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.7%; needs +1.5%",
-            "Model EV -3.5%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 12,
+          "rank": 8,
           "event_id": "actionnetwork-310619",
           "game": "BYU Cougars at Georgia Bulldogs",
           "selection": "Georgia Bulldogs",
@@ -2349,7 +2064,7 @@
           "probability_edge": -0.008085,
           "expected_value": -0.041242,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2362,21 +2077,48 @@
           ]
         },
         {
-          "rank": 13,
+          "rank": 9,
+          "event_id": "actionnetwork-310358",
+          "game": "Baylor Bears at Missouri Tigers",
+          "selection": "Baylor Bears",
+          "opponent": "Missouri Tigers",
+          "side": "away",
+          "kickoff": "2027-01-01T00:30:00.000Z",
+          "sportsbook": "betmgm",
+          "american_odds": 120,
+          "model_probability": 0.427498,
+          "market_probability": 0.437228,
+          "probability_edge": -0.00973,
+          "expected_value": -0.059505,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -1.0%; needs +1.5%",
+            "Model EV -6.0%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 10,
           "event_id": "actionnetwork-310360",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "North Dakota State Bison",
           "opponent": "Ohio Bobcats",
           "side": "home",
           "kickoff": "2027-01-02T21:30:00.000Z",
-          "sportsbook": "fanduel",
+          "sportsbook": "betmgm",
           "american_odds": -375,
           "model_probability": 0.746224,
           "market_probability": 0.764151,
           "probability_edge": -0.017927,
           "expected_value": -0.054783,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2389,19 +2131,46 @@
           ]
         },
         {
-          "rank": 14,
-          "event_id": "actionnetwork-310357",
-          "game": "USC Trojans at Ole Miss Rebels",
-          "selection": "Ole Miss Rebels",
-          "opponent": "USC Trojans",
+          "rank": 11,
+          "event_id": "actionnetwork-310359",
+          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+          "selection": "Memphis Tigers",
+          "opponent": "Louisiana Tech Bulldogs",
+          "side": "away",
+          "kickoff": "2027-01-02T20:30:00.000Z",
+          "sportsbook": "betrivers",
+          "american_odds": -385,
+          "model_probability": 0.745113,
+          "market_probability": 0.771505,
+          "probability_edge": -0.026392,
+          "expected_value": -0.061351,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D2",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -2.6%; needs +1.5%",
+            "Model EV -6.1%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 12,
+          "event_id": "actionnetwork-310329",
+          "game": "Oklahoma Sooners at Wisconsin Badgers",
+          "selection": "Wisconsin Badgers",
+          "opponent": "Oklahoma Sooners",
           "side": "home",
-          "kickoff": "2026-12-31T20:45:00.000Z",
+          "kickoff": "2027-01-02T17:00:00.000Z",
           "sportsbook": "caesars",
-          "american_odds": -164,
-          "model_probability": 0.588782,
-          "market_probability": 0.609236,
-          "probability_edge": -0.020454,
-          "expected_value": -0.052205,
+          "american_odds": 119,
+          "model_probability": 0.417745,
+          "market_probability": 0.447018,
+          "probability_edge": -0.029273,
+          "expected_value": -0.085138,
           "stake_fraction": 0.0,
           "timing_bucket": "D1",
           "book_count": 5,
@@ -2411,107 +2180,26 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -2.0%; needs +1.5%",
-            "Model EV -5.2%; needs +4.0%"
+            "Probability edge -2.9%; needs +1.5%",
+            "Model EV -8.5%; needs +4.0%"
           ]
         },
         {
-          "rank": 15,
-          "event_id": "actionnetwork-310686",
-          "game": "Miami (FL) Hurricanes at Utah Utes",
-          "selection": "Utah Utes",
-          "opponent": "Miami (FL) Hurricanes",
-          "side": "home",
-          "kickoff": "2026-12-31T00:30:00.000Z",
-          "sportsbook": "caesars",
-          "american_odds": -107,
-          "model_probability": 0.472649,
-          "market_probability": 0.497805,
-          "probability_edge": -0.025156,
-          "expected_value": -0.085623,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -2.5%; needs +1.5%",
-            "Model EV -8.6%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 16,
-          "event_id": "actionnetwork-310359",
-          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
-          "selection": "Memphis Tigers",
-          "opponent": "Louisiana Tech Bulldogs",
-          "side": "away",
-          "kickoff": "2027-01-02T20:30:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": -385,
-          "model_probability": 0.740356,
-          "market_probability": 0.765902,
-          "probability_edge": -0.025546,
-          "expected_value": -0.067344,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D3",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -2.6%; needs +1.5%",
-            "Model EV -6.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 17,
-          "event_id": "actionnetwork-310329",
-          "game": "Oklahoma Sooners at Wisconsin Badgers",
-          "selection": "Wisconsin Badgers",
-          "opponent": "Oklahoma Sooners",
-          "side": "home",
-          "kickoff": "2027-01-02T17:00:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 128,
-          "model_probability": 0.411009,
-          "market_probability": 0.438349,
-          "probability_edge": -0.02734,
-          "expected_value": -0.062899,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D2",
-          "book_count": 5,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -2.7%; needs +1.5%",
-            "Model EV -6.3%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 18,
+          "rank": 13,
           "event_id": "actionnetwork-310657",
           "game": "Texas Longhorns at Wake Forest Demon Deacons",
           "selection": "Wake Forest Demon Deacons",
           "opponent": "Texas Longhorns",
           "side": "home",
           "kickoff": "2027-01-02T01:00:00.000Z",
-          "sportsbook": "betrivers",
-          "american_odds": 150,
-          "model_probability": 0.363756,
-          "market_probability": 0.395257,
-          "probability_edge": -0.031501,
-          "expected_value": -0.090611,
+          "sportsbook": "betmgm",
+          "american_odds": 145,
+          "model_probability": 0.360319,
+          "market_probability": 0.390764,
+          "probability_edge": -0.030445,
+          "expected_value": -0.117219,
           "stake_fraction": 0.0,
-          "timing_bucket": "D2",
+          "timing_bucket": "D1",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2519,24 +2207,24 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -3.2%; needs +1.5%",
-            "Model EV -9.1%; needs +4.0%"
+            "Probability edge -3.0%; needs +1.5%",
+            "Model EV -11.7%; needs +4.0%"
           ]
         },
         {
-          "rank": 19,
-          "event_id": "actionnetwork-310338",
-          "game": "Penn State Nittany Lions at Kentucky Wildcats",
-          "selection": "Kentucky Wildcats",
-          "opponent": "Penn State Nittany Lions",
+          "rank": 14,
+          "event_id": "actionnetwork-310357",
+          "game": "USC Trojans at Ole Miss Rebels",
+          "selection": "Ole Miss Rebels",
+          "opponent": "USC Trojans",
           "side": "home",
-          "kickoff": "2026-12-30T20:00:00.000Z",
-          "sportsbook": "caesars",
-          "american_odds": -143,
-          "model_probability": 0.526852,
-          "market_probability": 0.568512,
-          "probability_edge": -0.04166,
-          "expected_value": -0.104721,
+          "kickoff": "2026-12-31T20:45:00.000Z",
+          "sportsbook": "fanduel",
+          "american_odds": -260,
+          "model_probability": 0.663306,
+          "market_probability": 0.700162,
+          "probability_edge": -0.036856,
+          "expected_value": -0.081577,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 5,
@@ -2546,12 +2234,12 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -4.2%; needs +1.5%",
-            "Model EV -10.5%; needs +4.0%"
+            "Probability edge -3.7%; needs +1.5%",
+            "Model EV -8.2%; needs +4.0%"
           ]
         },
         {
-          "rank": 20,
+          "rank": 15,
           "event_id": "actionnetwork-310340",
           "game": "Iowa State Cyclones at LSU Tigers",
           "selection": "Iowa State Cyclones",
@@ -2560,12 +2248,12 @@
           "kickoff": "2027-01-03T00:30:00.000Z",
           "sportsbook": "draftkings",
           "american_odds": 225,
-          "model_probability": 0.261003,
-          "market_probability": 0.311102,
-          "probability_edge": -0.050099,
-          "expected_value": -0.151742,
+          "model_probability": 0.252259,
+          "market_probability": 0.298805,
+          "probability_edge": -0.046546,
+          "expected_value": -0.180159,
           "stake_fraction": 0.0,
-          "timing_bucket": "D3",
+          "timing_bucket": "D2",
           "book_count": 5,
           "qualifies": false,
           "flags": [
@@ -2573,129 +2261,44 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -5.0%; needs +1.5%",
-            "Model EV -15.2%; needs +4.0%"
+            "Probability edge -4.7%; needs +1.5%",
+            "Model EV -18.0%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 16,
+          "event_id": "actionnetwork-310356",
+          "game": "SMU Mustangs at UCLA Bruins",
+          "selection": "UCLA Bruins",
+          "opponent": "SMU Mustangs",
+          "side": "home",
+          "kickoff": "2026-12-31T19:00:00.000Z",
+          "sportsbook": "caesars",
+          "american_odds": -360,
+          "model_probability": 0.701911,
+          "market_probability": 0.757188,
+          "probability_edge": -0.055278,
+          "expected_value": -0.103114,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 5,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -5.5%; needs +1.5%",
+            "Model EV -10.3%; needs +4.0%"
           ]
         }
       ],
       "price_history": [
         {
-          "event_id": "actionnetwork-310338",
-          "side": "away",
-          "selection": "Penn State Nittany Lions",
-          "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 130,
-              "expected_value": 0.085864,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-18T12:10:06Z",
-              "timing_bucket": "D8+",
-              "american_odds": 128,
-              "expected_value": 0.072328,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-19T12:42:27Z",
-              "timing_bucket": "D8+",
-              "american_odds": 128,
-              "expected_value": 0.072328,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-20T12:06:40Z",
-              "timing_bucket": "D8+",
-              "american_odds": 128,
-              "expected_value": 0.071068,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-21T12:05:53Z",
-              "timing_bucket": "D8+",
-              "american_odds": 125,
-              "expected_value": 0.062636,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-22T12:10:51Z",
-              "timing_bucket": "D8+",
-              "american_odds": 130,
-              "expected_value": 0.067589,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-23T12:07:09Z",
-              "timing_bucket": "D7",
-              "american_odds": 131,
-              "expected_value": 0.06522,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-24T12:45:06Z",
-              "timing_bucket": "D6",
-              "american_odds": 131,
-              "expected_value": 0.065095,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-25T12:07:01Z",
-              "timing_bucket": "D5",
-              "american_odds": 136,
-              "expected_value": 0.087285,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-26T12:04:34Z",
-              "timing_bucket": "D4",
-              "american_odds": 136,
-              "expected_value": 0.08695,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-27T12:02:25Z",
-              "timing_bucket": "D3",
-              "american_odds": 138,
-              "expected_value": 0.077544,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-28T12:06:41Z",
-              "timing_bucket": "D2",
-              "american_odds": 150,
-              "expected_value": 0.084823,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-29T13:25:21Z",
-              "timing_bucket": "D1",
-              "american_odds": 170,
-              "expected_value": 0.108336,
-              "qualifies": false
-            },
-            {
-              "captured_at": "2026-12-30T18:38:37Z",
-              "timing_bucket": "D0",
-              "american_odds": 124,
-              "expected_value": 0.059852,
-              "qualifies": false
-            }
-          ]
-        },
-        {
           "event_id": "actionnetwork-310356",
           "side": "away",
           "selection": "SMU Mustangs",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 172,
-              "expected_value": 0.08786,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -2786,6 +2389,13 @@
               "american_odds": 265,
               "expected_value": 0.214229,
               "qualifies": false
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D0",
+              "american_odds": 300,
+              "expected_value": 0.192356,
+              "qualifies": false
             }
           ]
         },
@@ -2794,13 +2404,6 @@
           "side": "away",
           "selection": "USC Trojans",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": -108,
-              "expected_value": -0.015542,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -2891,6 +2494,13 @@
               "american_odds": 163,
               "expected_value": 0.081504,
               "qualifies": false
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D0",
+              "american_odds": 235,
+              "expected_value": 0.127926,
+              "qualifies": false
             }
           ]
         },
@@ -2899,13 +2509,6 @@
           "side": "home",
           "selection": "Louisiana Tech Bulldogs",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 235,
-              "expected_value": 0.025521,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -2996,6 +2599,13 @@
               "american_odds": 340,
               "expected_value": 0.142433,
               "qualifies": false
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D2",
+              "american_odds": 340,
+              "expected_value": 0.121501,
+              "qualifies": false
             }
           ]
         },
@@ -3004,13 +2614,6 @@
           "side": "away",
           "selection": "Ohio Bobcats",
           "snapshots": [
-            {
-              "captured_at": "2026-12-17T12:11:19Z",
-              "timing_bucket": "D8+",
-              "american_odds": 310,
-              "expected_value": 0.041712,
-              "qualifies": false
-            },
             {
               "captured_at": "2026-12-18T12:10:06Z",
               "timing_bucket": "D8+",
@@ -3098,6 +2701,13 @@
             {
               "captured_at": "2026-12-30T18:38:37Z",
               "timing_bucket": "D3",
+              "american_odds": 310,
+              "expected_value": 0.040481,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2026-12-31T17:54:44Z",
+              "timing_bucket": "D2",
               "american_odds": 310,
               "expected_value": 0.040481,
               "qualifies": false
