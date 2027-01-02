@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T12:02:19Z",
-  "slate_date": "2027-01-01",
-  "run_label": "Jan 1 \u00b7 7:02 AM ET",
+  "generated_at": "2027-01-02T12:06:43Z",
+  "slate_date": "2027-01-02",
+  "run_label": "Jan 2 \u00b7 7:06 AM ET",
   "kickoff_window": null,
   "model_version": "ncaaf-market-residual-v2-alpha75",
   "week": 1,
-  "scanned_games": 7,
-  "schedule_matches": 7,
+  "scanned_games": 6,
+  "schedule_matches": 6,
   "qualifying_count": 1,
   "alpha_label": "75% residual \u00b7 21% effective FPI",
   "qualified_bets": [
@@ -18,15 +18,15 @@
       "selection": "Louisiana Tech Bulldogs",
       "opponent": "Memphis Tigers",
       "side": "home",
-      "kickoff": "2027-01-02T20:30:00Z",
+      "kickoff": "2027-01-02T21:00:00Z",
       "sportsbook": "fanduel",
-      "american_odds": 350,
-      "model_probability": 0.259162,
-      "market_probability": 0.218457,
-      "probability_edge": 0.040705,
-      "expected_value": 0.166228,
-      "stake_fraction": 0.004749,
-      "timing_bucket": "D1",
+      "american_odds": 450,
+      "model_probability": 0.236933,
+      "market_probability": 0.193798,
+      "probability_edge": 0.043134,
+      "expected_value": 0.303129,
+      "stake_fraction": 0.005,
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": true,
       "flags": [],
@@ -41,22 +41,22 @@
       "selection": "LSU Tigers",
       "opponent": "Iowa State Cyclones",
       "side": "home",
-      "kickoff": "2027-01-03T00:30:00Z",
-      "sportsbook": "fanduel",
-      "american_odds": -260,
-      "model_probability": 0.733966,
-      "market_probability": 0.701195,
-      "probability_edge": 0.03277,
-      "expected_value": 0.01626,
+      "kickoff": "2027-01-03T00:50:00Z",
+      "sportsbook": "betrivers",
+      "american_odds": -245,
+      "model_probability": 0.72676,
+      "market_probability": 0.69078,
+      "probability_edge": 0.03598,
+      "expected_value": 0.023396,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Model EV +1.6%; needs +4.0%"
+        "Model EV +2.3%; needs +4.0%"
       ]
     },
     {
@@ -67,93 +67,39 @@
       "opponent": "Wisconsin Badgers",
       "side": "away",
       "kickoff": "2027-01-02T17:00:00Z",
-      "sportsbook": "bovada",
-      "american_odds": -127,
-      "model_probability": 0.555492,
-      "market_probability": 0.544383,
-      "probability_edge": 0.011109,
-      "expected_value": -0.007113,
+      "sportsbook": "betmgm",
+      "american_odds": -112,
+      "model_probability": 0.534496,
+      "market_probability": 0.517364,
+      "probability_edge": 0.017132,
+      "expected_value": 0.011725,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
-        "edge_below_threshold",
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge +1.1%; needs +1.5%",
-        "Model EV -0.7%; needs +4.0%"
+        "Model EV +1.2%; needs +4.0%"
       ]
     },
     {
       "rank": 3,
-      "event_id": "366e07cb355b054b5747aa173e789f93",
-      "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-      "selection": "Iowa Hawkeyes",
-      "opponent": "Notre Dame Fighting Irish",
-      "side": "away",
-      "kickoff": "2027-01-01T17:00:00Z",
-      "sportsbook": "lowvig",
-      "american_odds": 347,
-      "model_probability": 0.230985,
-      "market_probability": 0.222783,
-      "probability_edge": 0.008202,
-      "expected_value": 0.032504,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 7,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge +0.8%; needs +1.5%",
-        "Model EV +3.3%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 4,
-      "event_id": "876cebe00ff18f156e21963b04d2db57",
-      "game": "BYU Cougars at Georgia Bulldogs",
-      "selection": "BYU Cougars",
-      "opponent": "Georgia Bulldogs",
-      "side": "away",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "sportsbook": "fanduel",
-      "american_odds": 680,
-      "model_probability": 0.144952,
-      "market_probability": 0.136986,
-      "probability_edge": 0.007966,
-      "expected_value": 0.130629,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 7,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge +0.8%; needs +1.5%"
-      ]
-    },
-    {
-      "rank": 5,
       "event_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
       "game": "Ohio Bobcats at North Dakota State Bison",
       "selection": "Ohio Bobcats",
       "opponent": "North Dakota State Bison",
       "side": "away",
       "kickoff": "2027-01-02T21:30:00Z",
-      "sportsbook": "betrivers",
-      "american_odds": 335,
-      "model_probability": 0.23575,
-      "market_probability": 0.231054,
-      "probability_edge": 0.004696,
-      "expected_value": 0.02551,
+      "sportsbook": "draftkings",
+      "american_odds": 320,
+      "model_probability": 0.238597,
+      "market_probability": 0.234562,
+      "probability_edge": 0.004035,
+      "expected_value": 0.002108,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
@@ -161,24 +107,78 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge +0.5%; needs +1.5%",
-        "Model EV +2.6%; needs +4.0%"
+        "Probability edge +0.4%; needs +1.5%",
+        "Model EV +0.2%; needs +4.0%"
+      ]
+    },
+    {
+      "rank": 4,
+      "event_id": "a9323f3671761db3d8268f78f341cfd1",
+      "game": "Notre Dame Fighting Irish at Utah Utes",
+      "selection": "Notre Dame Fighting Irish",
+      "opponent": "Utah Utes",
+      "side": "away",
+      "kickoff": "2027-01-16T00:30:00Z",
+      "sportsbook": "betmgm",
+      "american_odds": -210,
+      "model_probability": 0.656249,
+      "market_probability": 0.655356,
+      "probability_edge": 0.000893,
+      "expected_value": -0.031251,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D8+",
+      "book_count": 6,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge +0.1%; needs +1.5%",
+        "Model EV -3.1%; needs +4.0%"
+      ]
+    },
+    {
+      "rank": 5,
+      "event_id": "5baeead62b33b3045724e68cfa228992",
+      "game": "Texas Longhorns at Wake Forest Demon Deacons",
+      "selection": "Wake Forest Demon Deacons",
+      "opponent": "Texas Longhorns",
+      "side": "home",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "sportsbook": "betonlineag",
+      "american_odds": 157,
+      "model_probability": 0.379522,
+      "market_probability": 0.37889,
+      "probability_edge": 0.000631,
+      "expected_value": -0.024629,
+      "stake_fraction": 0.0,
+      "timing_bucket": "D0",
+      "book_count": 7,
+      "qualifies": false,
+      "flags": [
+        "edge_below_threshold",
+        "ev_below_threshold"
+      ],
+      "gate_reasons": [
+        "Probability edge +0.1%; needs +1.5%",
+        "Model EV -2.5%; needs +4.0%"
       ]
     },
     {
       "rank": 6,
       "event_id": "5baeead62b33b3045724e68cfa228992",
       "game": "Texas Longhorns at Wake Forest Demon Deacons",
-      "selection": "Wake Forest Demon Deacons",
-      "opponent": "Texas Longhorns",
-      "side": "home",
-      "kickoff": "2027-01-02T01:00:00Z",
-      "sportsbook": "betonlineag",
-      "american_odds": 149,
-      "model_probability": 0.389496,
-      "market_probability": 0.389442,
-      "probability_edge": 5.4e-05,
-      "expected_value": -0.030155,
+      "selection": "Texas Longhorns",
+      "opponent": "Wake Forest Demon Deacons",
+      "side": "away",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "sportsbook": "fanduel",
+      "american_odds": -166,
+      "model_probability": 0.620478,
+      "market_probability": 0.62111,
+      "probability_edge": -0.000631,
+      "expected_value": -0.00574,
       "stake_fraction": 0.0,
       "timing_bucket": "D0",
       "book_count": 7,
@@ -188,35 +188,35 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge +0.0%; needs +1.5%",
-        "Model EV -3.0%; needs +4.0%"
+        "Probability edge -0.1%; needs +1.5%",
+        "Model EV -0.6%; needs +4.0%"
       ]
     },
     {
       "rank": 7,
-      "event_id": "5baeead62b33b3045724e68cfa228992",
-      "game": "Texas Longhorns at Wake Forest Demon Deacons",
-      "selection": "Texas Longhorns",
-      "opponent": "Wake Forest Demon Deacons",
-      "side": "away",
-      "kickoff": "2027-01-02T01:00:00Z",
+      "event_id": "a9323f3671761db3d8268f78f341cfd1",
+      "game": "Notre Dame Fighting Irish at Utah Utes",
+      "selection": "Utah Utes",
+      "opponent": "Notre Dame Fighting Irish",
+      "side": "home",
+      "kickoff": "2027-01-16T00:30:00Z",
       "sportsbook": "betonlineag",
-      "american_odds": -170,
-      "model_probability": 0.610504,
-      "market_probability": 0.610558,
-      "probability_edge": -5.4e-05,
-      "expected_value": -0.030376,
+      "american_odds": 183,
+      "model_probability": 0.343751,
+      "market_probability": 0.344644,
+      "probability_edge": -0.000893,
+      "expected_value": -0.027185,
       "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 7,
+      "timing_bucket": "D8+",
+      "book_count": 6,
       "qualifies": false,
       "flags": [
         "edge_below_threshold",
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -0.0%; needs +1.5%",
-        "Model EV -3.0%; needs +4.0%"
+        "Probability edge -0.1%; needs +1.5%",
+        "Model EV -2.7%; needs +4.0%"
       ]
     },
     {
@@ -227,14 +227,14 @@
       "opponent": "Ohio Bobcats",
       "side": "home",
       "kickoff": "2027-01-02T21:30:00Z",
-      "sportsbook": "fanduel",
-      "american_odds": -365,
-      "model_probability": 0.76425,
-      "market_probability": 0.768946,
-      "probability_edge": -0.004696,
-      "expected_value": -0.026366,
+      "sportsbook": "betmgm",
+      "american_odds": -375,
+      "model_probability": 0.761403,
+      "market_probability": 0.765438,
+      "probability_edge": -0.004035,
+      "expected_value": -0.035556,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
@@ -242,66 +242,12 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -0.5%; needs +1.5%",
-        "Model EV -2.6%; needs +4.0%"
+        "Probability edge -0.4%; needs +1.5%",
+        "Model EV -3.6%; needs +4.0%"
       ]
     },
     {
       "rank": 9,
-      "event_id": "876cebe00ff18f156e21963b04d2db57",
-      "game": "BYU Cougars at Georgia Bulldogs",
-      "selection": "Georgia Bulldogs",
-      "opponent": "BYU Cougars",
-      "side": "home",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "sportsbook": "betonlineag",
-      "american_odds": -875,
-      "model_probability": 0.855048,
-      "market_probability": 0.863014,
-      "probability_edge": -0.007966,
-      "expected_value": -0.047233,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 7,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge -0.8%; needs +1.5%",
-        "Model EV -4.7%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 10,
-      "event_id": "366e07cb355b054b5747aa173e789f93",
-      "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-      "selection": "Notre Dame Fighting Irish",
-      "opponent": "Iowa Hawkeyes",
-      "side": "home",
-      "kickoff": "2027-01-01T17:00:00Z",
-      "sportsbook": "bovada",
-      "american_odds": -390,
-      "model_probability": 0.769015,
-      "market_probability": 0.777217,
-      "probability_edge": -0.008202,
-      "expected_value": -0.033802,
-      "stake_fraction": 0.0,
-      "timing_bucket": "D0",
-      "book_count": 7,
-      "qualifies": false,
-      "flags": [
-        "edge_below_threshold",
-        "ev_below_threshold"
-      ],
-      "gate_reasons": [
-        "Probability edge -0.8%; needs +1.5%",
-        "Model EV -3.4%; needs +4.0%"
-      ]
-    },
-    {
-      "rank": 11,
       "event_id": "497a309c88d6879588346836f8b74c4f",
       "game": "Oklahoma Sooners at Wisconsin Badgers",
       "selection": "Wisconsin Badgers",
@@ -309,13 +255,13 @@
       "side": "home",
       "kickoff": "2027-01-02T17:00:00Z",
       "sportsbook": "betonlineag",
-      "american_odds": 115,
-      "model_probability": 0.444508,
-      "market_probability": 0.455617,
-      "probability_edge": -0.011109,
-      "expected_value": -0.044307,
+      "american_odds": 100,
+      "model_probability": 0.465504,
+      "market_probability": 0.482636,
+      "probability_edge": -0.017132,
+      "expected_value": -0.068992,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
@@ -323,26 +269,26 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -1.1%; needs +1.5%",
-        "Model EV -4.4%; needs +4.0%"
+        "Probability edge -1.7%; needs +1.5%",
+        "Model EV -6.9%; needs +4.0%"
       ]
     },
     {
-      "rank": 12,
+      "rank": 10,
       "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
       "game": "Iowa State Cyclones at LSU Tigers",
       "selection": "Iowa State Cyclones",
       "opponent": "LSU Tigers",
       "side": "away",
-      "kickoff": "2027-01-03T00:30:00Z",
-      "sportsbook": "draftkings",
-      "american_odds": 225,
-      "model_probability": 0.266034,
-      "market_probability": 0.298805,
-      "probability_edge": -0.03277,
-      "expected_value": -0.135388,
+      "kickoff": "2027-01-03T00:50:00Z",
+      "sportsbook": "bovada",
+      "american_odds": 215,
+      "model_probability": 0.27324,
+      "market_probability": 0.30922,
+      "probability_edge": -0.03598,
+      "expected_value": -0.139293,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
@@ -350,26 +296,26 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -3.3%; needs +1.5%",
-        "Model EV -13.5%; needs +4.0%"
+        "Probability edge -3.6%; needs +1.5%",
+        "Model EV -13.9%; needs +4.0%"
       ]
     },
     {
-      "rank": 13,
+      "rank": 11,
       "event_id": "500a7e732e1d2743b1e412c987f7a7be",
       "game": "Memphis Tigers at Louisiana Tech Bulldogs",
       "selection": "Memphis Tigers",
       "opponent": "Louisiana Tech Bulldogs",
       "side": "away",
-      "kickoff": "2027-01-02T20:30:00Z",
-      "sportsbook": "betrivers",
-      "american_odds": -385,
-      "model_probability": 0.740838,
-      "market_probability": 0.781543,
-      "probability_edge": -0.040705,
-      "expected_value": -0.066736,
+      "kickoff": "2027-01-02T21:00:00Z",
+      "sportsbook": "draftkings",
+      "american_odds": -500,
+      "model_probability": 0.763067,
+      "market_probability": 0.806202,
+      "probability_edge": -0.043134,
+      "expected_value": -0.084319,
       "stake_fraction": 0.0,
-      "timing_bucket": "D1",
+      "timing_bucket": "D0",
       "book_count": 7,
       "qualifies": false,
       "flags": [
@@ -377,8 +323,8 @@
         "ev_below_threshold"
       ],
       "gate_reasons": [
-        "Probability edge -4.1%; needs +1.5%",
-        "Model EV -6.7%; needs +4.0%"
+        "Probability edge -4.3%; needs +1.5%",
+        "Model EV -8.4%; needs +4.0%"
       ]
     }
   ],
@@ -451,10 +397,10 @@
     {
       "label": "D0",
       "window": "0\u201324 hours",
-      "signals": 91,
+      "signals": 92,
       "graded": 91,
       "price_clv": 0.0,
-      "roi": -0.2517542579500396
+      "roi": -0.25175425795003964
     }
   ],
   "price_history": [
@@ -468,6 +414,13 @@
           "timing_bucket": "D1",
           "american_odds": 350,
           "expected_value": 0.166228,
+          "qualifies": true
+        },
+        {
+          "captured_at": "2027-01-02T12:06:43Z",
+          "timing_bucket": "D0",
+          "american_odds": 450,
+          "expected_value": 0.303129,
           "qualifies": true
         }
       ]
@@ -490,15 +443,15 @@
           "selection": "Louisiana Tech Bulldogs",
           "opponent": "Memphis Tigers",
           "side": "home",
-          "kickoff": "2027-01-02T20:30:00Z",
+          "kickoff": "2027-01-02T21:00:00Z",
           "sportsbook": "fanduel",
-          "american_odds": 350,
-          "model_probability": 0.259162,
-          "market_probability": 0.218457,
-          "probability_edge": 0.040705,
-          "expected_value": 0.166228,
-          "stake_fraction": 0.004749,
-          "timing_bucket": "D1",
+          "american_odds": 450,
+          "model_probability": 0.236933,
+          "market_probability": 0.193798,
+          "probability_edge": 0.043134,
+          "expected_value": 0.303129,
+          "stake_fraction": 0.005,
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": true,
           "flags": [],
@@ -513,22 +466,22 @@
           "selection": "LSU Tigers",
           "opponent": "Iowa State Cyclones",
           "side": "home",
-          "kickoff": "2027-01-03T00:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -260,
-          "model_probability": 0.733966,
-          "market_probability": 0.701195,
-          "probability_edge": 0.03277,
-          "expected_value": 0.01626,
+          "kickoff": "2027-01-03T00:50:00Z",
+          "sportsbook": "betrivers",
+          "american_odds": -245,
+          "model_probability": 0.72676,
+          "market_probability": 0.69078,
+          "probability_edge": 0.03598,
+          "expected_value": 0.023396,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Model EV +1.6%; needs +4.0%"
+            "Model EV +2.3%; needs +4.0%"
           ]
         },
         {
@@ -539,93 +492,39 @@
           "opponent": "Wisconsin Badgers",
           "side": "away",
           "kickoff": "2027-01-02T17:00:00Z",
-          "sportsbook": "bovada",
-          "american_odds": -127,
-          "model_probability": 0.555492,
-          "market_probability": 0.544383,
-          "probability_edge": 0.011109,
-          "expected_value": -0.007113,
+          "sportsbook": "betmgm",
+          "american_odds": -112,
+          "model_probability": 0.534496,
+          "market_probability": 0.517364,
+          "probability_edge": 0.017132,
+          "expected_value": 0.011725,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
-            "edge_below_threshold",
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge +1.1%; needs +1.5%",
-            "Model EV -0.7%; needs +4.0%"
+            "Model EV +1.2%; needs +4.0%"
           ]
         },
         {
           "rank": 3,
-          "event_id": "366e07cb355b054b5747aa173e789f93",
-          "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-          "selection": "Iowa Hawkeyes",
-          "opponent": "Notre Dame Fighting Irish",
-          "side": "away",
-          "kickoff": "2027-01-01T17:00:00Z",
-          "sportsbook": "lowvig",
-          "american_odds": 347,
-          "model_probability": 0.230985,
-          "market_probability": 0.222783,
-          "probability_edge": 0.008202,
-          "expected_value": 0.032504,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.8%; needs +1.5%",
-            "Model EV +3.3%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 4,
-          "event_id": "876cebe00ff18f156e21963b04d2db57",
-          "game": "BYU Cougars at Georgia Bulldogs",
-          "selection": "BYU Cougars",
-          "opponent": "Georgia Bulldogs",
-          "side": "away",
-          "kickoff": "2027-01-01T21:00:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": 680,
-          "model_probability": 0.144952,
-          "market_probability": 0.136986,
-          "probability_edge": 0.007966,
-          "expected_value": 0.130629,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.8%; needs +1.5%"
-          ]
-        },
-        {
-          "rank": 5,
           "event_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "Ohio Bobcats",
           "opponent": "North Dakota State Bison",
           "side": "away",
           "kickoff": "2027-01-02T21:30:00Z",
-          "sportsbook": "betrivers",
-          "american_odds": 335,
-          "model_probability": 0.23575,
-          "market_probability": 0.231054,
-          "probability_edge": 0.004696,
-          "expected_value": 0.02551,
+          "sportsbook": "draftkings",
+          "american_odds": 320,
+          "model_probability": 0.238597,
+          "market_probability": 0.234562,
+          "probability_edge": 0.004035,
+          "expected_value": 0.002108,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -633,24 +532,78 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge +0.5%; needs +1.5%",
-            "Model EV +2.6%; needs +4.0%"
+            "Probability edge +0.4%; needs +1.5%",
+            "Model EV +0.2%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 4,
+          "event_id": "a9323f3671761db3d8268f78f341cfd1",
+          "game": "Notre Dame Fighting Irish at Utah Utes",
+          "selection": "Notre Dame Fighting Irish",
+          "opponent": "Utah Utes",
+          "side": "away",
+          "kickoff": "2027-01-16T00:30:00Z",
+          "sportsbook": "betmgm",
+          "american_odds": -210,
+          "model_probability": 0.656249,
+          "market_probability": 0.655356,
+          "probability_edge": 0.000893,
+          "expected_value": -0.031251,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 6,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge +0.1%; needs +1.5%",
+            "Model EV -3.1%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 5,
+          "event_id": "5baeead62b33b3045724e68cfa228992",
+          "game": "Texas Longhorns at Wake Forest Demon Deacons",
+          "selection": "Wake Forest Demon Deacons",
+          "opponent": "Texas Longhorns",
+          "side": "home",
+          "kickoff": "2027-01-02T21:00:00Z",
+          "sportsbook": "betonlineag",
+          "american_odds": 157,
+          "model_probability": 0.379522,
+          "market_probability": 0.37889,
+          "probability_edge": 0.000631,
+          "expected_value": -0.024629,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge +0.1%; needs +1.5%",
+            "Model EV -2.5%; needs +4.0%"
           ]
         },
         {
           "rank": 6,
           "event_id": "5baeead62b33b3045724e68cfa228992",
           "game": "Texas Longhorns at Wake Forest Demon Deacons",
-          "selection": "Wake Forest Demon Deacons",
-          "opponent": "Texas Longhorns",
-          "side": "home",
-          "kickoff": "2027-01-02T01:00:00Z",
-          "sportsbook": "betonlineag",
-          "american_odds": 149,
-          "model_probability": 0.389496,
-          "market_probability": 0.389442,
-          "probability_edge": 5.4e-05,
-          "expected_value": -0.030155,
+          "selection": "Texas Longhorns",
+          "opponent": "Wake Forest Demon Deacons",
+          "side": "away",
+          "kickoff": "2027-01-02T21:00:00Z",
+          "sportsbook": "fanduel",
+          "american_odds": -166,
+          "model_probability": 0.620478,
+          "market_probability": 0.62111,
+          "probability_edge": -0.000631,
+          "expected_value": -0.00574,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 7,
@@ -660,35 +613,35 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge +0.0%; needs +1.5%",
-            "Model EV -3.0%; needs +4.0%"
+            "Probability edge -0.1%; needs +1.5%",
+            "Model EV -0.6%; needs +4.0%"
           ]
         },
         {
           "rank": 7,
-          "event_id": "5baeead62b33b3045724e68cfa228992",
-          "game": "Texas Longhorns at Wake Forest Demon Deacons",
-          "selection": "Texas Longhorns",
-          "opponent": "Wake Forest Demon Deacons",
-          "side": "away",
-          "kickoff": "2027-01-02T01:00:00Z",
+          "event_id": "a9323f3671761db3d8268f78f341cfd1",
+          "game": "Notre Dame Fighting Irish at Utah Utes",
+          "selection": "Utah Utes",
+          "opponent": "Notre Dame Fighting Irish",
+          "side": "home",
+          "kickoff": "2027-01-16T00:30:00Z",
           "sportsbook": "betonlineag",
-          "american_odds": -170,
-          "model_probability": 0.610504,
-          "market_probability": 0.610558,
-          "probability_edge": -5.4e-05,
-          "expected_value": -0.030376,
+          "american_odds": 183,
+          "model_probability": 0.343751,
+          "market_probability": 0.344644,
+          "probability_edge": -0.000893,
+          "expected_value": -0.027185,
           "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
+          "timing_bucket": "D8+",
+          "book_count": 6,
           "qualifies": false,
           "flags": [
             "edge_below_threshold",
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -0.0%; needs +1.5%",
-            "Model EV -3.0%; needs +4.0%"
+            "Probability edge -0.1%; needs +1.5%",
+            "Model EV -2.7%; needs +4.0%"
           ]
         },
         {
@@ -699,14 +652,14 @@
           "opponent": "Ohio Bobcats",
           "side": "home",
           "kickoff": "2027-01-02T21:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -365,
-          "model_probability": 0.76425,
-          "market_probability": 0.768946,
-          "probability_edge": -0.004696,
-          "expected_value": -0.026366,
+          "sportsbook": "betmgm",
+          "american_odds": -375,
+          "model_probability": 0.761403,
+          "market_probability": 0.765438,
+          "probability_edge": -0.004035,
+          "expected_value": -0.035556,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -714,66 +667,12 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -0.5%; needs +1.5%",
-            "Model EV -2.6%; needs +4.0%"
+            "Probability edge -0.4%; needs +1.5%",
+            "Model EV -3.6%; needs +4.0%"
           ]
         },
         {
           "rank": 9,
-          "event_id": "876cebe00ff18f156e21963b04d2db57",
-          "game": "BYU Cougars at Georgia Bulldogs",
-          "selection": "Georgia Bulldogs",
-          "opponent": "BYU Cougars",
-          "side": "home",
-          "kickoff": "2027-01-01T21:00:00Z",
-          "sportsbook": "betonlineag",
-          "american_odds": -875,
-          "model_probability": 0.855048,
-          "market_probability": 0.863014,
-          "probability_edge": -0.007966,
-          "expected_value": -0.047233,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.8%; needs +1.5%",
-            "Model EV -4.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 10,
-          "event_id": "366e07cb355b054b5747aa173e789f93",
-          "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-          "selection": "Notre Dame Fighting Irish",
-          "opponent": "Iowa Hawkeyes",
-          "side": "home",
-          "kickoff": "2027-01-01T17:00:00Z",
-          "sportsbook": "bovada",
-          "american_odds": -390,
-          "model_probability": 0.769015,
-          "market_probability": 0.777217,
-          "probability_edge": -0.008202,
-          "expected_value": -0.033802,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.8%; needs +1.5%",
-            "Model EV -3.4%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 11,
           "event_id": "497a309c88d6879588346836f8b74c4f",
           "game": "Oklahoma Sooners at Wisconsin Badgers",
           "selection": "Wisconsin Badgers",
@@ -781,13 +680,13 @@
           "side": "home",
           "kickoff": "2027-01-02T17:00:00Z",
           "sportsbook": "betonlineag",
-          "american_odds": 115,
-          "model_probability": 0.444508,
-          "market_probability": 0.455617,
-          "probability_edge": -0.011109,
-          "expected_value": -0.044307,
+          "american_odds": 100,
+          "model_probability": 0.465504,
+          "market_probability": 0.482636,
+          "probability_edge": -0.017132,
+          "expected_value": -0.068992,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -795,26 +694,26 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -1.1%; needs +1.5%",
-            "Model EV -4.4%; needs +4.0%"
+            "Probability edge -1.7%; needs +1.5%",
+            "Model EV -6.9%; needs +4.0%"
           ]
         },
         {
-          "rank": 12,
+          "rank": 10,
           "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
           "game": "Iowa State Cyclones at LSU Tigers",
           "selection": "Iowa State Cyclones",
           "opponent": "LSU Tigers",
           "side": "away",
-          "kickoff": "2027-01-03T00:30:00Z",
-          "sportsbook": "draftkings",
-          "american_odds": 225,
-          "model_probability": 0.266034,
-          "market_probability": 0.298805,
-          "probability_edge": -0.03277,
-          "expected_value": -0.135388,
+          "kickoff": "2027-01-03T00:50:00Z",
+          "sportsbook": "bovada",
+          "american_odds": 215,
+          "model_probability": 0.27324,
+          "market_probability": 0.30922,
+          "probability_edge": -0.03598,
+          "expected_value": -0.139293,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -822,26 +721,26 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -3.3%; needs +1.5%",
-            "Model EV -13.5%; needs +4.0%"
+            "Probability edge -3.6%; needs +1.5%",
+            "Model EV -13.9%; needs +4.0%"
           ]
         },
         {
-          "rank": 13,
+          "rank": 11,
           "event_id": "500a7e732e1d2743b1e412c987f7a7be",
           "game": "Memphis Tigers at Louisiana Tech Bulldogs",
           "selection": "Memphis Tigers",
           "opponent": "Louisiana Tech Bulldogs",
           "side": "away",
-          "kickoff": "2027-01-02T20:30:00Z",
-          "sportsbook": "betrivers",
-          "american_odds": -385,
-          "model_probability": 0.740838,
-          "market_probability": 0.781543,
-          "probability_edge": -0.040705,
-          "expected_value": -0.066736,
+          "kickoff": "2027-01-02T21:00:00Z",
+          "sportsbook": "draftkings",
+          "american_odds": -500,
+          "model_probability": 0.763067,
+          "market_probability": 0.806202,
+          "probability_edge": -0.043134,
+          "expected_value": -0.084319,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -849,8 +748,8 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -4.1%; needs +1.5%",
-            "Model EV -6.7%; needs +4.0%"
+            "Probability edge -4.3%; needs +1.5%",
+            "Model EV -8.4%; needs +4.0%"
           ]
         }
       ],
@@ -866,6 +765,13 @@
               "american_odds": 350,
               "expected_value": 0.166228,
               "qualifies": true
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": 450,
+              "expected_value": 0.303129,
+              "qualifies": true
             }
           ]
         }
@@ -878,7 +784,7 @@
       "description": "A shadow research model. Its signals are tracked daily but never place paper bets.",
       "research_only": true,
       "candidate": "market_public_ensemble",
-      "qualifying_count": 2,
+      "qualifying_count": 5,
       "qualified_bets": [
         {
           "rank": 1,
@@ -887,15 +793,15 @@
           "selection": "Louisiana Tech Bulldogs",
           "opponent": "Memphis Tigers",
           "side": "home",
-          "kickoff": "2027-01-02T20:30:00Z",
+          "kickoff": "2027-01-02T21:00:00Z",
           "sportsbook": "fanduel",
-          "american_odds": 350,
-          "model_probability": 0.24643,
-          "market_probability": 0.218457,
-          "probability_edge": 0.027973,
-          "expected_value": 0.108933,
+          "american_odds": 450,
+          "model_probability": 0.224966,
+          "market_probability": 0.193798,
+          "probability_edge": 0.031167,
+          "expected_value": 0.237312,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": true,
           "flags": [],
@@ -909,14 +815,77 @@
           "opponent": "North Dakota State Bison",
           "side": "away",
           "kickoff": "2027-01-02T21:30:00Z",
-          "sportsbook": "betrivers",
-          "american_odds": 335,
-          "model_probability": 0.249774,
-          "market_probability": 0.231054,
-          "probability_edge": 0.01872,
-          "expected_value": 0.086517,
+          "sportsbook": "draftkings",
+          "american_odds": 320,
+          "model_probability": 0.25272,
+          "market_probability": 0.234562,
+          "probability_edge": 0.018158,
+          "expected_value": 0.061424,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 3,
+          "event_id": "497a309c88d6879588346836f8b74c4f",
+          "game": "Oklahoma Sooners at Wisconsin Badgers",
+          "selection": "Oklahoma Sooners",
+          "opponent": "Wisconsin Badgers",
+          "side": "away",
+          "kickoff": "2027-01-02T17:00:00Z",
+          "sportsbook": "betmgm",
+          "american_odds": -112,
+          "model_probability": 0.554796,
+          "market_probability": 0.517364,
+          "probability_edge": 0.037431,
+          "expected_value": 0.050149,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 4,
+          "event_id": "5baeead62b33b3045724e68cfa228992",
+          "game": "Texas Longhorns at Wake Forest Demon Deacons",
+          "selection": "Texas Longhorns",
+          "opponent": "Wake Forest Demon Deacons",
+          "side": "away",
+          "kickoff": "2027-01-02T21:00:00Z",
+          "sportsbook": "fanduel",
+          "american_odds": -166,
+          "model_probability": 0.651752,
+          "market_probability": 0.62111,
+          "probability_edge": 0.030642,
+          "expected_value": 0.044373,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": true,
+          "flags": [],
+          "gate_reasons": []
+        },
+        {
+          "rank": 5,
+          "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+          "game": "Iowa State Cyclones at LSU Tigers",
+          "selection": "LSU Tigers",
+          "opponent": "Iowa State Cyclones",
+          "side": "home",
+          "kickoff": "2027-01-03T00:50:00Z",
+          "sportsbook": "betrivers",
+          "american_odds": -245,
+          "model_probability": 0.740675,
+          "market_probability": 0.69078,
+          "probability_edge": 0.049895,
+          "expected_value": 0.042992,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": true,
           "flags": [],
@@ -926,18 +895,72 @@
       "watchlist": [
         {
           "rank": 1,
-          "event_id": "0a6f35ed622c81bbdbe44f5cb7e40082",
-          "game": "BYU Cougars at Wake Forest Demon Deacons",
-          "selection": "BYU Cougars",
+          "event_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
+          "game": "Wake Forest Demon Deacons at Georgia Bulldogs",
+          "selection": "Georgia Bulldogs",
           "opponent": "Wake Forest Demon Deacons",
+          "side": "home",
+          "kickoff": "2027-01-15T00:31:00Z",
+          "sportsbook": "draftkings",
+          "american_odds": -550,
+          "model_probability": 0.859666,
+          "market_probability": 0.810345,
+          "probability_edge": 0.049321,
+          "expected_value": 0.015969,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 2,
+          "qualifies": false,
+          "flags": [
+            "schedule_unmatched",
+            "too_few_books",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "No verified schedule match",
+            "Only 2 books; needs 3",
+            "Model EV +1.6%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 2,
+          "event_id": "a9323f3671761db3d8268f78f341cfd1",
+          "game": "Notre Dame Fighting Irish at Utah Utes",
+          "selection": "Notre Dame Fighting Irish",
+          "opponent": "Utah Utes",
+          "side": "away",
+          "kickoff": "2027-01-16T00:30:00Z",
+          "sportsbook": "betmgm",
+          "american_odds": -210,
+          "model_probability": 0.676874,
+          "market_probability": 0.655356,
+          "probability_edge": 0.021518,
+          "expected_value": -0.000805,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D8+",
+          "book_count": 6,
+          "qualifies": false,
+          "flags": [
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Model EV -0.1%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 3,
+          "event_id": "962916610bbe937795f6f29a51d87d11",
+          "game": "Texas Longhorns at Georgia Bulldogs",
+          "selection": "Texas Longhorns",
+          "opponent": "Georgia Bulldogs",
           "side": "away",
           "kickoff": "2027-01-15T00:30:00Z",
           "sportsbook": "fanduel",
-          "american_odds": 134,
-          "model_probability": 0.475255,
-          "market_probability": 0.412846,
-          "probability_edge": 0.062409,
-          "expected_value": 0.112097,
+          "american_odds": 340,
+          "model_probability": 0.244389,
+          "market_probability": 0.226463,
+          "probability_edge": 0.017926,
+          "expected_value": 0.075312,
           "stake_fraction": 0.0,
           "timing_bucket": "D8+",
           "book_count": 2,
@@ -952,345 +975,19 @@
           ]
         },
         {
-          "rank": 2,
-          "event_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
-          "game": "Wake Forest Demon Deacons at Georgia Bulldogs",
-          "selection": "Georgia Bulldogs",
-          "opponent": "Wake Forest Demon Deacons",
-          "side": "home",
-          "kickoff": "2027-01-15T00:30:00Z",
-          "sportsbook": "draftkings",
-          "american_odds": -440,
-          "model_probability": 0.845197,
-          "market_probability": 0.786936,
-          "probability_edge": 0.058261,
-          "expected_value": 0.037287,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Model EV +3.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 3,
-          "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
-          "game": "Iowa State Cyclones at LSU Tigers",
-          "selection": "LSU Tigers",
-          "opponent": "Iowa State Cyclones",
-          "side": "home",
-          "kickoff": "2027-01-03T00:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -260,
-          "model_probability": 0.747779,
-          "market_probability": 0.701195,
-          "probability_edge": 0.046583,
-          "expected_value": 0.035386,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Model EV +3.5%; needs +4.0%"
-          ]
-        },
-        {
           "rank": 4,
-          "event_id": "a9323f3671761db3d8268f78f341cfd1",
-          "game": "Notre Dame Fighting Irish at Utah Utes",
-          "selection": "Notre Dame Fighting Irish",
-          "opponent": "Utah Utes",
-          "side": "away",
-          "kickoff": "2027-01-16T00:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -235,
-          "model_probability": 0.714192,
-          "market_probability": 0.672735,
-          "probability_edge": 0.041458,
-          "expected_value": 0.018104,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Model EV +1.8%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 5,
-          "event_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-          "game": "BYU Cougars at Texas Longhorns",
-          "selection": "Texas Longhorns",
-          "opponent": "BYU Cougars",
-          "side": "home",
-          "kickoff": "2027-01-15T00:30:00Z",
-          "sportsbook": "draftkings",
-          "american_odds": -245,
-          "model_probability": 0.719136,
-          "market_probability": 0.685904,
-          "probability_edge": 0.033232,
-          "expected_value": 0.012661,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Model EV +1.3%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 6,
-          "event_id": "5baeead62b33b3045724e68cfa228992",
-          "game": "Texas Longhorns at Wake Forest Demon Deacons",
-          "selection": "Texas Longhorns",
-          "opponent": "Wake Forest Demon Deacons",
-          "side": "away",
-          "kickoff": "2027-01-02T01:00:00Z",
-          "sportsbook": "betonlineag",
-          "american_odds": -170,
-          "model_probability": 0.642437,
-          "market_probability": 0.610558,
-          "probability_edge": 0.031879,
-          "expected_value": 0.020341,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Model EV +2.0%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 7,
-          "event_id": "497a309c88d6879588346836f8b74c4f",
-          "game": "Oklahoma Sooners at Wisconsin Badgers",
-          "selection": "Oklahoma Sooners",
-          "opponent": "Wisconsin Badgers",
-          "side": "away",
-          "kickoff": "2027-01-02T17:00:00Z",
-          "sportsbook": "bovada",
-          "american_odds": -127,
-          "model_probability": 0.575692,
-          "market_probability": 0.544383,
-          "probability_edge": 0.031309,
-          "expected_value": 0.028993,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Model EV +2.9%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 8,
-          "event_id": "2491806f3e9381c078782e5b73d34c28",
-          "game": "Iowa Hawkeyes at Utah Utes",
-          "selection": "Iowa Hawkeyes",
-          "opponent": "Utah Utes",
-          "side": "away",
-          "kickoff": "2027-01-16T00:31:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": 122,
-          "model_probability": 0.465299,
-          "market_probability": 0.440023,
-          "probability_edge": 0.025276,
-          "expected_value": 0.032964,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Model EV +3.3%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 9,
-          "event_id": "962916610bbe937795f6f29a51d87d11",
-          "game": "Texas Longhorns at Georgia Bulldogs",
-          "selection": "Texas Longhorns",
-          "opponent": "Georgia Bulldogs",
-          "side": "away",
-          "kickoff": "2027-01-15T00:30:00Z",
-          "sportsbook": "draftkings",
-          "american_odds": 310,
-          "model_probability": 0.252964,
-          "market_probability": 0.236802,
-          "probability_edge": 0.016162,
-          "expected_value": 0.037153,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Model EV +3.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 10,
-          "event_id": "876cebe00ff18f156e21963b04d2db57",
-          "game": "BYU Cougars at Georgia Bulldogs",
-          "selection": "BYU Cougars",
-          "opponent": "Georgia Bulldogs",
-          "side": "away",
-          "kickoff": "2027-01-01T21:00:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": 680,
-          "model_probability": 0.143535,
-          "market_probability": 0.136986,
-          "probability_edge": 0.006548,
-          "expected_value": 0.119571,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.7%; needs +1.5%"
-          ]
-        },
-        {
-          "rank": 11,
-          "event_id": "366e07cb355b054b5747aa173e789f93",
-          "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-          "selection": "Iowa Hawkeyes",
-          "opponent": "Notre Dame Fighting Irish",
-          "side": "away",
-          "kickoff": "2027-01-01T17:00:00Z",
-          "sportsbook": "lowvig",
-          "american_odds": 347,
-          "model_probability": 0.225322,
-          "market_probability": 0.222783,
-          "probability_edge": 0.00254,
-          "expected_value": 0.007191,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge +0.3%; needs +1.5%",
-            "Model EV +0.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 12,
-          "event_id": "366e07cb355b054b5747aa173e789f93",
-          "game": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-          "selection": "Notre Dame Fighting Irish",
-          "opponent": "Iowa Hawkeyes",
-          "side": "home",
-          "kickoff": "2027-01-01T17:00:00Z",
-          "sportsbook": "bovada",
-          "american_odds": -390,
-          "model_probability": 0.774678,
-          "market_probability": 0.777217,
-          "probability_edge": -0.00254,
-          "expected_value": -0.026687,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.3%; needs +1.5%",
-            "Model EV -2.7%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 13,
-          "event_id": "876cebe00ff18f156e21963b04d2db57",
-          "game": "BYU Cougars at Georgia Bulldogs",
-          "selection": "Georgia Bulldogs",
-          "opponent": "BYU Cougars",
-          "side": "home",
-          "kickoff": "2027-01-01T21:00:00Z",
-          "sportsbook": "betonlineag",
-          "american_odds": -875,
-          "model_probability": 0.856465,
-          "market_probability": 0.863014,
-          "probability_edge": -0.006548,
-          "expected_value": -0.045653,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D0",
-          "book_count": 7,
-          "qualifies": false,
-          "flags": [
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "Probability edge -0.7%; needs +1.5%",
-            "Model EV -4.6%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 14,
           "event_id": "962916610bbe937795f6f29a51d87d11",
           "game": "Texas Longhorns at Georgia Bulldogs",
           "selection": "Georgia Bulldogs",
           "opponent": "Texas Longhorns",
           "side": "home",
           "kickoff": "2027-01-15T00:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -385,
-          "model_probability": 0.747036,
-          "market_probability": 0.763198,
-          "probability_edge": -0.016162,
-          "expected_value": -0.058929,
+          "sportsbook": "draftkings",
+          "american_odds": -395,
+          "model_probability": 0.755611,
+          "market_probability": 0.773537,
+          "probability_edge": -0.017926,
+          "expected_value": -0.053095,
           "stake_fraction": 0.0,
           "timing_bucket": "D8+",
           "book_count": 2,
@@ -1304,26 +1001,26 @@
           "gate_reasons": [
             "No verified schedule match",
             "Only 2 books; needs 3",
-            "Probability edge -1.6%; needs +1.5%",
-            "Model EV -5.9%; needs +4.0%"
+            "Probability edge -1.8%; needs +1.5%",
+            "Model EV -5.3%; needs +4.0%"
           ]
         },
         {
-          "rank": 15,
+          "rank": 5,
           "event_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
           "game": "Ohio Bobcats at North Dakota State Bison",
           "selection": "North Dakota State Bison",
           "opponent": "Ohio Bobcats",
           "side": "home",
           "kickoff": "2027-01-02T21:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": -365,
-          "model_probability": 0.750226,
-          "market_probability": 0.768946,
-          "probability_edge": -0.01872,
-          "expected_value": -0.044233,
+          "sportsbook": "betmgm",
+          "american_odds": -375,
+          "model_probability": 0.74728,
+          "market_probability": 0.765438,
+          "probability_edge": -0.018158,
+          "expected_value": -0.053445,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -1331,84 +1028,53 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -1.9%; needs +1.5%",
-            "Model EV -4.4%; needs +4.0%"
+            "Probability edge -1.8%; needs +1.5%",
+            "Model EV -5.3%; needs +4.0%"
           ]
         },
         {
-          "rank": 16,
-          "event_id": "2491806f3e9381c078782e5b73d34c28",
-          "game": "Iowa Hawkeyes at Utah Utes",
+          "rank": 6,
+          "event_id": "a9323f3671761db3d8268f78f341cfd1",
+          "game": "Notre Dame Fighting Irish at Utah Utes",
           "selection": "Utah Utes",
-          "opponent": "Iowa Hawkeyes",
+          "opponent": "Notre Dame Fighting Irish",
           "side": "home",
-          "kickoff": "2027-01-16T00:31:00Z",
-          "sportsbook": "draftkings",
-          "american_odds": -135,
-          "model_probability": 0.534701,
-          "market_probability": 0.559977,
-          "probability_edge": -0.025276,
-          "expected_value": -0.069225,
+          "kickoff": "2027-01-16T00:30:00Z",
+          "sportsbook": "betonlineag",
+          "american_odds": 183,
+          "model_probability": 0.323126,
+          "market_probability": 0.344644,
+          "probability_edge": -0.021518,
+          "expected_value": -0.085553,
           "stake_fraction": 0.0,
           "timing_bucket": "D8+",
-          "book_count": 2,
-          "qualifies": false,
-          "flags": [
-            "schedule_unmatched",
-            "too_few_books",
-            "edge_below_threshold",
-            "ev_below_threshold"
-          ],
-          "gate_reasons": [
-            "No verified schedule match",
-            "Only 2 books; needs 3",
-            "Probability edge -2.5%; needs +1.5%",
-            "Model EV -6.9%; needs +4.0%"
-          ]
-        },
-        {
-          "rank": 17,
-          "event_id": "500a7e732e1d2743b1e412c987f7a7be",
-          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
-          "selection": "Memphis Tigers",
-          "opponent": "Louisiana Tech Bulldogs",
-          "side": "away",
-          "kickoff": "2027-01-02T20:30:00Z",
-          "sportsbook": "betrivers",
-          "american_odds": -385,
-          "model_probability": 0.75357,
-          "market_probability": 0.781543,
-          "probability_edge": -0.027973,
-          "expected_value": -0.050697,
-          "stake_fraction": 0.0,
-          "timing_bucket": "D1",
-          "book_count": 7,
+          "book_count": 6,
           "qualifies": false,
           "flags": [
             "edge_below_threshold",
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -2.8%; needs +1.5%",
-            "Model EV -5.1%; needs +4.0%"
+            "Probability edge -2.2%; needs +1.5%",
+            "Model EV -8.6%; needs +4.0%"
           ]
         },
         {
-          "rank": 18,
-          "event_id": "497a309c88d6879588346836f8b74c4f",
-          "game": "Oklahoma Sooners at Wisconsin Badgers",
-          "selection": "Wisconsin Badgers",
-          "opponent": "Oklahoma Sooners",
+          "rank": 7,
+          "event_id": "5baeead62b33b3045724e68cfa228992",
+          "game": "Texas Longhorns at Wake Forest Demon Deacons",
+          "selection": "Wake Forest Demon Deacons",
+          "opponent": "Texas Longhorns",
           "side": "home",
-          "kickoff": "2027-01-02T17:00:00Z",
+          "kickoff": "2027-01-02T21:00:00Z",
           "sportsbook": "betonlineag",
-          "american_odds": 115,
-          "model_probability": 0.424308,
-          "market_probability": 0.455617,
-          "probability_edge": -0.031309,
-          "expected_value": -0.087738,
+          "american_odds": 157,
+          "model_probability": 0.348248,
+          "market_probability": 0.37889,
+          "probability_edge": -0.030642,
+          "expected_value": -0.105002,
           "stake_fraction": 0.0,
-          "timing_bucket": "D1",
+          "timing_bucket": "D0",
           "book_count": 7,
           "qualifies": false,
           "flags": [
@@ -1417,23 +1083,23 @@
           ],
           "gate_reasons": [
             "Probability edge -3.1%; needs +1.5%",
-            "Model EV -8.8%; needs +4.0%"
+            "Model EV -10.5%; needs +4.0%"
           ]
         },
         {
-          "rank": 19,
-          "event_id": "5baeead62b33b3045724e68cfa228992",
-          "game": "Texas Longhorns at Wake Forest Demon Deacons",
-          "selection": "Wake Forest Demon Deacons",
-          "opponent": "Texas Longhorns",
-          "side": "home",
-          "kickoff": "2027-01-02T01:00:00Z",
-          "sportsbook": "betonlineag",
-          "american_odds": 149,
-          "model_probability": 0.357563,
-          "market_probability": 0.389442,
-          "probability_edge": -0.031879,
-          "expected_value": -0.109669,
+          "rank": 8,
+          "event_id": "500a7e732e1d2743b1e412c987f7a7be",
+          "game": "Memphis Tigers at Louisiana Tech Bulldogs",
+          "selection": "Memphis Tigers",
+          "opponent": "Louisiana Tech Bulldogs",
+          "side": "away",
+          "kickoff": "2027-01-02T21:00:00Z",
+          "sportsbook": "draftkings",
+          "american_odds": -500,
+          "model_probability": 0.775034,
+          "market_probability": 0.806202,
+          "probability_edge": -0.031167,
+          "expected_value": -0.069959,
           "stake_fraction": 0.0,
           "timing_bucket": "D0",
           "book_count": 7,
@@ -1443,24 +1109,51 @@
             "ev_below_threshold"
           ],
           "gate_reasons": [
-            "Probability edge -3.2%; needs +1.5%",
+            "Probability edge -3.1%; needs +1.5%",
+            "Model EV -7.0%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 9,
+          "event_id": "497a309c88d6879588346836f8b74c4f",
+          "game": "Oklahoma Sooners at Wisconsin Badgers",
+          "selection": "Wisconsin Badgers",
+          "opponent": "Oklahoma Sooners",
+          "side": "home",
+          "kickoff": "2027-01-02T17:00:00Z",
+          "sportsbook": "betonlineag",
+          "american_odds": 100,
+          "model_probability": 0.445204,
+          "market_probability": 0.482636,
+          "probability_edge": -0.037431,
+          "expected_value": -0.109591,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -3.7%; needs +1.5%",
             "Model EV -11.0%; needs +4.0%"
           ]
         },
         {
-          "rank": 20,
-          "event_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-          "game": "BYU Cougars at Texas Longhorns",
-          "selection": "BYU Cougars",
-          "opponent": "Texas Longhorns",
+          "rank": 10,
+          "event_id": "e3fbd4373e1cad4764c4b085cf0edcd4",
+          "game": "Wake Forest Demon Deacons at Georgia Bulldogs",
+          "selection": "Wake Forest Demon Deacons",
+          "opponent": "Georgia Bulldogs",
           "side": "away",
-          "kickoff": "2027-01-15T00:30:00Z",
-          "sportsbook": "fanduel",
-          "american_odds": 210,
-          "model_probability": 0.280864,
-          "market_probability": 0.314096,
-          "probability_edge": -0.033232,
-          "expected_value": -0.129322,
+          "kickoff": "2027-01-15T00:31:00Z",
+          "sportsbook": "draftkings",
+          "american_odds": 410,
+          "model_probability": 0.140334,
+          "market_probability": 0.189655,
+          "probability_edge": -0.049321,
+          "expected_value": -0.284298,
           "stake_fraction": 0.0,
           "timing_bucket": "D8+",
           "book_count": 2,
@@ -1474,12 +1167,60 @@
           "gate_reasons": [
             "No verified schedule match",
             "Only 2 books; needs 3",
-            "Probability edge -3.3%; needs +1.5%",
-            "Model EV -12.9%; needs +4.0%"
+            "Probability edge -4.9%; needs +1.5%",
+            "Model EV -28.4%; needs +4.0%"
+          ]
+        },
+        {
+          "rank": 11,
+          "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+          "game": "Iowa State Cyclones at LSU Tigers",
+          "selection": "Iowa State Cyclones",
+          "opponent": "LSU Tigers",
+          "side": "away",
+          "kickoff": "2027-01-03T00:50:00Z",
+          "sportsbook": "bovada",
+          "american_odds": 215,
+          "model_probability": 0.259325,
+          "market_probability": 0.30922,
+          "probability_edge": -0.049895,
+          "expected_value": -0.183127,
+          "stake_fraction": 0.0,
+          "timing_bucket": "D0",
+          "book_count": 7,
+          "qualifies": false,
+          "flags": [
+            "edge_below_threshold",
+            "ev_below_threshold"
+          ],
+          "gate_reasons": [
+            "Probability edge -5.0%; needs +1.5%",
+            "Model EV -18.3%; needs +4.0%"
           ]
         }
       ],
       "price_history": [
+        {
+          "event_id": "497a309c88d6879588346836f8b74c4f",
+          "side": "away",
+          "selection": "Oklahoma Sooners",
+          "snapshots": [
+            {
+              "captured_at": "2027-01-01T12:02:19Z",
+              "timing_bucket": "D1",
+              "american_odds": -127,
+              "expected_value": 0.028993,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": -112,
+              "expected_value": 0.050149,
+              "qualifies": false
+            }
+          ]
+        },
         {
           "event_id": "500a7e732e1d2743b1e412c987f7a7be",
           "side": "home",
@@ -1490,6 +1231,55 @@
               "timing_bucket": "D1",
               "american_odds": 350,
               "expected_value": 0.108933,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": 450,
+              "expected_value": 0.237312,
+              "qualifies": false
+            }
+          ]
+        },
+        {
+          "event_id": "5baeead62b33b3045724e68cfa228992",
+          "side": "away",
+          "selection": "Texas Longhorns",
+          "snapshots": [
+            {
+              "captured_at": "2027-01-01T12:02:19Z",
+              "timing_bucket": "D0",
+              "american_odds": -170,
+              "expected_value": 0.020341,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": -166,
+              "expected_value": 0.044373,
+              "qualifies": false
+            }
+          ]
+        },
+        {
+          "event_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+          "side": "home",
+          "selection": "LSU Tigers",
+          "snapshots": [
+            {
+              "captured_at": "2027-01-01T12:02:19Z",
+              "timing_bucket": "D1",
+              "american_odds": -260,
+              "expected_value": 0.035386,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": -245,
+              "expected_value": 0.042992,
               "qualifies": false
             }
           ]
@@ -1504,6 +1294,13 @@
               "timing_bucket": "D1",
               "american_odds": 335,
               "expected_value": 0.086517,
+              "qualifies": false
+            },
+            {
+              "captured_at": "2027-01-02T12:06:43Z",
+              "timing_bucket": "D0",
+              "american_odds": 320,
+              "expected_value": 0.061424,
               "qualifies": false
             }
           ]
